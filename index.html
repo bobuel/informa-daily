@@ -1,0 +1,5 @@
+---
+layout: report
+title: Latest
+---
+{% assign p = site.posts.first %}{{p.content}}<nav><a href="{{p.url | relative_url}}">Permanent link</a>{% if p.previous %}<a href="{{p.previous.url | relative_url}}">Previous edition</a>{% endif %}</nav>

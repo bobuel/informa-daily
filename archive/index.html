@@ -1,0 +1,5 @@
+---
+layout: report
+title: Archive
+---
+<style>body{background:#f5f5f0;font:17px/1.5 system-ui}main{max-width:600px;margin:auto;padding:20px}article{padding:15px 0;border-bottom:1px solid #ccc}time{display:block;color:#666;font-size:14px}a{color:#125b52}input{padding:12px;width:100%;box-sizing:border-box;font-size:17px}</style><main><h1>Informa Daily</h1><input type="search" aria-label="Search reports" placeholder="Search every edition">{% for p in site.posts %}<article><time>{{p.date | date: '%Y-%m-%d'}}</time><a href="{{p.url | relative_url}}">{{p.title | escape}}</a><span hidden>{{p.content | split: '</style>' | last | strip_html | escape}}</span></article>{% endfor %}</main><script>document.querySelector('input').oninput=function(){for(let a of document.querySelectorAll('article'))a.hidden=!a.textContent.toLowerCase().includes(this.value.toLowerCase())}</script>

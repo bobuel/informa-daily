@@ -1,0 +1,6 @@
+title: Informa Daily
+url: https://bobuel.github.io
+baseurl: /informa-daily
+permalink: /:year/:month/:day/
+future: true
+plugins: [jekyll-feed]
