@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Simulation Eats the Stack"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Simulation Eats the Stack</div>
+    <div class="header-date">Sunday, August 23, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/ainews-10-worse-100x-cheaper-10000x">Simulation is the new scaling law — 10% worse, 100x cheaper, 10,000x faster</a></div>
+      <div class="story-why">Latent Space makes the case that simulation is displacing raw training compute as the dominant scaling paradigm. Simile AI (founded by Joon Sung Park of Generative Agents fame) is building 8 billion digital twins for enterprise testing — treating synthetic populations as the training ground rather than crawled internet data. The economics are brutal: slightly worse results at 100x lower cost and 10,000x faster iteration.</div>
+      <div class="story-forward">→ <strong>If</strong> simulation becomes the default scaling lever, the bottleneck shifts from GPU supply to behavioral data quality. Watch Skan AI ($63M raise for process observation) and Simile AI as the clearest bets on this thesis. If either ships enterprise contracts by Q4, the 'simulation layer' becomes a named market category. 🔁 Developing story</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/ainews-10-worse-100x-cheaper-10000x">Latent Space</a> · <a href="https://www.latent.space/p/simile">Latent Space (Simile AI)</a> · <a href="https://www.latent.space/p/attention-interface">Latent Space (Harness Evolution)</a></div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/attention-interface">The harness is absorbing into model weights — and Nvidia proved it matters more than the model</a></div>
+      <div class="story-why">Latent Space argues that agent harness functionality is being internalized into model weights, turning the harness from scaffolding into an attention-directing interface. Separately, Nvidia research shows that tuning the surrounding harness yields larger performance gains than switching to a stronger model. Combined thesis: the orchestration layer is becoming the product, not the wrapper.</div>
+      <div class="story-forward">→ <strong>If</strong> harness tuning &gt; model quality holds at scale, then companies like Base44, LangChain, and CrewAI are competing on a dimension that matters more than which frontier model they default to. Watch whether Nvidia productizes 'harness optimization' as a service alongside their GPU cloud. 🔁 Developing story</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/attention-interface">Latent Space</a> · <a href="https://techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero/">TechCrunch</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://www.opensourceforu.com/2026/08/openai-open-sources-codex-harness/">OpenAI open sources its Codex harness framework</a></div>
+      <div class="story-why">OpenAI released the harness framework underlying Codex as open source — the orchestration layer that manages tool calls, file operations, and workflow graphs for coding agents. This is not a model release; it's the scaffolding that makes Codex work as an agent. The timing amplifies the Nvidia finding: if harness &gt; model, open-sourcing the harness is a strategic move to commoditize the complementary layer.</div>
+      <div class="story-forward">→ <strong>If</strong> Codex Harness and Nvidia's NOOA converge on similar patterns, the 'harness standard' conversation starts in earnest. Watch for LangChain and CrewAI adoption or rejection signals within 30 days. The question: does open-sourcing the harness lock developers into OpenAI models, or genuinely commoditize orchestration? · Manually forwarded</div>
+      <div class="story-sources">Sources: <a href="https://www.opensourceforu.com/2026/08/openai-open-sources-codex-harness/">Open Source For You</a> · Manually forwarded</div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/08/22/openai-says-california-should-strengthen-its-ai-safety-bill/">OpenAI reverses course — now wants California to strengthen its AI safety bill</a></div>
+      <div class="story-why">OpenAI publicly urged California lawmakers to strengthen SB 53, the AI safety bill it previously opposed. The reversal suggests either genuine policy evolution or strategic positioning — backing a bill they can shape now rather than fighting a stricter one later. Either way, the largest AI lab endorsing stronger state regulation changes the lobbying dynamics for every other lab.</div>
+      <div class="story-forward">→ <strong>If</strong> SB 53 passes with both OpenAI and Anthropic endorsing it, expect copycat legislation in 3–5 more states by mid-2027. The holdouts are Meta and Google. The real test: does OpenAI's support survive if the bill adds provisions they dislike in committee?</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/08/22/openai-says-california-should-strengthen-its-ai-safety-bill/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practitioner</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Aug/22/linus-torvalds/">Linus Torvalds on AI-assisted kernel debugging: 'tireless helper' that tried to quit several times</a></div>
+        <div class="mention-desc">Torvalds used AI to repeatedly add diagnostic code and analyze results during kernel debugging — explicitly valuing persistence over autonomy. The model tried to declare the issue unsolvable; Torvalds kept pushing. AI as relentless grunt-work partner, not creative problem-solver.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Aug/22/linus-torvalds/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Insight</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Aug/22/more-than-just-code-review/">The real coding-agent skill is confident verification, not line-by-line review</a></div>
+        <div class="mention-desc">Willison argues that effective agent use requires learning to verify output through broader testing and inspection strategies rather than reading every generated line. The skill gap isn't prompting — it's knowing when you can trust the result.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Aug/22/more-than-just-code-review/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Research</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research/">DeepMind alumni claim Faraday agent outperforms Anthropic and OpenAI at replicating research</a></div>
+        <div class="mention-desc">Inherent's Faraday agent reportedly outperforms frontier models specifically on research paper replication tasks. If the benchmark holds, it suggests that specialized agent design can beat raw model scale on domain-specific scientific work.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Trend</div>
+        <div class="mention-title"><a href="https://venturebeat.com/orchestration/enterprises-winning-with-ai-agents-are-limiting-how-much-the-agents-can-do-alone">Enterprises winning with AI agents are limiting autonomy, not expanding it</a></div>
+        <div class="mention-desc">VentureBeat reports that the most successful enterprise agent deployments constrain what agents can do independently — emphasizing scoped permissions and controlled workflows over maximum capability. The pattern mirrors the harness &gt; model finding from a deployment perspective.</div>
+        <div class="mention-sources">Sources: <a href="https://venturebeat.com/orchestration/enterprises-winning-with-ai-agents-are-limiting-how-much-the-agents-can-do-alone">VentureBeat</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://techcrunch.com/2026/08/22/frontier-ai-labs-still-wont-say-how-theyd-contain-a-rogue-model/">Frontier AI labs still won't say how they'd contain a rogue model</a></div>
+    <div class="to-watch-why">A new study finds that leading labs have few publicly documented containment plans for rogue AI behavior. The pressure increases as OpenAI now backs stronger safety regulation — the gap between stated support and operational preparedness becomes harder to ignore.</div>
+    <div class="to-watch-watchfor">Watch for: Whether OpenAI or Anthropic publish concrete containment protocols before SB 53 reaches a floor vote — credibility requires matching the lobbying with disclosed practice.</div>
+    <div class="to-watch-sources">Sources: <a href="https://techcrunch.com/2026/08/22/frontier-ai-labs-still-wont-say-how-theyd-contain-a-rogue-model/">TechCrunch</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Sunday August 23, 2026</div>
+    
+  </div>
+</div>

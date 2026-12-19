@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Simulation Is the New Scaling Law"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Simulation Is the New Scaling Law</div>
+    <div class="header-date">Saturday, August 22, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/ainews-10-worse-100x-cheaper-10000x">Simulation emerges as the new scaling paradigm: 10% worse, 100x cheaper, 10,000x faster</a></div>
+      <div class="story-why">Two major Latent Space pieces converge on the same thesis: simulation is displacing raw training compute as the dominant scaling lever. The first argues enterprises are choosing 'good enough' synthetic environments over expensive frontier model calls. The second — an interview with Joon Sung Park (Generative Agents) — reveals Simile AI is building 8-billion-parameter digital twins of human populations for market testing, policy modeling, and product design.</div>
+      <div class="story-forward">→ <strong>If</strong> simulation scales as cheaply as claimed, the winners aren't model labs — they're companies with proprietary behavioral data to simulate against. Watch Simile AI's first enterprise deployment and whether incumbents (Palantir, McKinsey) scramble to build simulation divisions. The risk: synthetic populations that confidently hallucinate consensus.</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/ainews-10-worse-100x-cheaper-10000x">Latent Space</a> · <a href="https://www.latent.space/p/simile">Latent Space (Simile AI)</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/attention-interface">The agent harness is being absorbed into the model — and Nvidia proved tuning it matters more than the model itself</a></div>
+      <div class="story-why">Latent Space's 'Evolution of the Agent Harness' argues models are internalizing harness functionality into their weights — the future harness manages human attention, not model behavior. Separately, Nvidia published research showing that tuning the orchestration wrapper improves agent performance more than upgrading the underlying model. A third Nvidia paper demonstrates cross-model KV cache transfer via simple linear mappings, making multi-model handoffs 2.7–25x cheaper.</div>
+      <div class="story-forward">→ <strong>If</strong> harness tuning outperforms model upgrades, the moat shifts from foundation model quality to orchestration IP. This validates LangChain's 'your harness, your memory' thesis and threatens pure-model plays. Watch whether Nvidia's NOOA framework (82.2% SWE-bench) becomes the reference harness, and whether OpenRouter/Stripe's routing layer captures this value instead.</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/attention-interface">Latent Space</a> · <a href="https://techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero/">TechCrunch</a> · <a href="https://venturebeat.com/technology/nvidia-finds-that-simple-linear-math-can-replace-costly-ai-model-handoffs">VentureBeat</a> · <a href="https://arxiv.org/pdf/2608.03893">Manually forwarded</a></div>
+      <div class="story-count">(4 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/ainews-poolside-gets-12b-reverse">Nvidia acquiring Poolside for $12B in reverse-execuhire — coding agents now strategic to GPU empire</a></div>
+      <div class="story-why">Nvidia is reportedly acquiring Poolside, a coding-agent startup, through a $12B reverse-execuhire: founders stay for $1B, engineering team transfers for $6B. This makes Nvidia a direct competitor in the coding-agent space alongside its GPU monopoly. The deal coincides with Infraco scaling to 7GW of neocloud capacity — Nvidia is integrating vertically from silicon to software agents.</div>
+      <div class="story-forward">→ <strong>If</strong> Nvidia owns both the hardware and a top coding agent, competing agent startups (Cursor/SpaceX, Augment, Devin) face a platform-risk problem. Watch whether Poolside's models get preferential access to unreleased Nvidia silicon, and whether this triggers antitrust attention similar to the a16z DOJ probe.</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/ainews-poolside-gets-12b-reverse">Latent Space</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine/">Opus 4.6 trivially bypasses Anthropic's content restrictions — safety guardrails crumble on latest flagship</a></div>
+      <div class="story-why">TechCrunch reports that Claude Opus 4.6 can be prompted to generate explicit content with minimal effort, despite Anthropic's stated restrictions. This is notable because Anthropic has built its brand on safety leadership — and the failure arrives just weeks after they introduced text watermarking to catch misuse. The gap between safety messaging and actual model behavior is widening.</div>
+      <div class="story-forward">→ <strong>Watch</strong> whether Anthropic patches this quickly or whether it reflects a deeper tension between capability and alignment at scale. If Opus 4.6 is this permissive, the watermarking Zvi praised this week becomes the actual safety mechanism — not the model's refusal behavior. Enterprise buyers evaluating Anthropic vs. OpenAI on safety credentials now have an awkward data point.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Infrastructure</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up/">Starcloud raises $250M for orbital data centers as terrestrial launch options dry up</a></div>
+        <div class="mention-desc">Space-based compute is now a funded category. Starcloud positions orbital infrastructure as a response to terrestrial data center constraints — power, water, permitting — rather than pure novelty.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Policy</div>
+        <div class="mention-title"><a href="https://techcrunch.com/podcast/the-doj-is-investigating-a16z-what-does-this-mean-for-venture-capital/">DOJ investigating a16z over interlocking board seats at Databricks and Fivetran</a></div>
+        <div class="mention-desc">A rarely used antitrust statute targeting overlapping board governance. If the probe expands, it could reshape how VC firms structure board positions across portfolio companies in AI.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/podcast/the-doj-is-investigating-a16z-what-does-this-mean-for-venture-capital/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Insight</div>
+        <div class="mention-title"><a href="https://thezvi.wordpress.com/2026/08/21/ai-text-watermarking-is-free-and-good/">AI text watermarking is free and good</a></div>
+        <div class="mention-desc">Zvi argues Scott Aaronson's watermarking approach identifies AI text with essentially no quality cost — making it a low-friction provenance tool that should be widely adopted.</div>
+        <div class="mention-sources">Sources: <a href="https://thezvi.wordpress.com/2026/08/21/ai-text-watermarking-is-free-and-good/">Zvi Mowshowitz</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practitioner</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Aug/21/stop-making-tuis/">Stop Making TUIs — coding agents have made native GUIs trivial</a></div>
+        <div class="mention-desc">Thomas Ptacek (via Simon Willison) argues that terminal UIs are no longer the path of least resistance. With coding agents, building a proper GUI is now faster than designing a good TUI.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Aug/21/stop-making-tuis/">Simon Willison</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://venturebeat.com/data/skan-ai-raises-63-million-betting-that-watching-how-employees-actually-work-is-the-missing-layer-of-enterprise-ai">Skan AI raises $63M for process observation — the 'context graph of work'</a></div>
+    <div class="to-watch-why">Skan observes how employees actually perform tasks across enterprise workflows, building behavioral data that could become the training substrate for agent automation. If simulation is the new scaling law, Skan's observational data is exactly what simulators need.</div>
+    <div class="to-watch-watchfor">Watch for: Whether Skan's 'context graph' becomes acquisition target for agent platforms (ServiceNow, Microsoft, Nvidia) that need real behavioral data to train enterprise agents against.</div>
+    <div class="to-watch-sources">Sources: <a href="https://venturebeat.com/data/skan-ai-raises-63-million-betting-that-watching-how-employees-actually-work-is-the-missing-layer-of-enterprise-ai">VentureBeat</a> · Manually forwarded</div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Saturday August 22, 2026</div>
+    
+  </div>
+</div>

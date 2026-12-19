@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Parameters Are Dead, AI Agents Hit Wall Street, and OpenAI Plays the Privacy Card"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Parameters Are Dead, AI Agents Hit Wall Street, and OpenAI Plays the Privacy Card</div>
+    <div class="header-date">Thursday, August 20, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/ainews-death-of-params-zai-ceo-jie">Z.ai CEO declares 'death of parameters' — GLM-5.3 advances come from RL on long-horizon environments, not scale</a></div>
+      <div class="story-why">Z.ai CEO Jie Tang argues parameter count is no longer a meaningful metric for model capability. GLM-5.3's gains come from reinforcement learning on long-horizon professional environments with fully synthetic verification pipelines. Tang identifies five scaling knobs including MoE sparsity, asserting that advanced skills require long causal chains that don't scale with parameters alone.</div>
+      <div class="story-forward">→ <strong>If</strong> Tang is right, the competitive moat shifts from raw compute to environment-design capability — who can build the richest synthetic training worlds. Watch whether Anthropic and OpenAI adjust their messaging away from parameter counts in the next 2-3 months, and whether open-source labs adopt this framing to position smaller models as 'post-parameter.'</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/ainews-death-of-params-zai-ceo-jie">Latent Space</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/08/20/binance-now-lets-ai-agents-trade-but-keeping-them-in-check-is-largely-up-to-users/">Binance opens trading to AI agents — oversight is 'largely up to users'</a></div>
+      <div class="story-why">Binance now allows AI agents to execute trades on its platform, but responsibility for risk management and oversight sits almost entirely with users. This is the first major crypto exchange to formally open the door to autonomous agent trading at scale, raising immediate questions about agent governance in financial markets.</div>
+      <div class="story-forward">→ <strong>If</strong> a rogue agent causes a flash crash or significant user losses in the next 90 days, expect regulators (especially the SEC and MiCA enforcers) to treat it as an enforcement catalyst. The real question isn't whether agents can trade — it's whether exchange-side circuit breakers exist. Watch for copycat announcements from Coinbase and Kraken.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/08/20/binance-now-lets-ai-agents-trade-but-keeping-them-in-check-is-largely-up-to-users/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/08/19/openai-seeks-to-one-up-anthropic-with-new-customer-privacy-protections/">OpenAI launches Private Safety Processing — zero-retention monitoring to counter Anthropic's 30-day policy</a></div>
+      <div class="story-why">OpenAI announced Private Safety Processing, an automated misuse-monitoring system that retains none of the customer's data, using confidential computing with encrypted memory. This is a direct competitive response to Anthropic's 30-day data retention policy for Mythos-class models. Enterprise data handling is becoming a key front in the OpenAI-Anthropic rivalry.</div>
+      <div class="story-forward">→ <strong>If</strong> enterprise buyers adopt 'zero-retention monitoring' as a procurement criterion, Anthropic faces pressure to match or explain its retention tradeoffs. Watch for Microsoft and Google Cloud to highlight their confidential-compute guarantees in upcoming model partnerships. The winner of the enterprise privacy narrative likely wins the next wave of regulated-industry contracts (banking, healthcare, defense).</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/08/19/openai-seeks-to-one-up-anthropic-with-new-customer-privacy-protections/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/08/19/cognition-ceo-denies-report-that-spacex-tried-to-acquire-the-startup/">Cognition denies SpaceX acquisition attempt — coding agent M&amp;A frenzy continues post-Cursor</a></div>
+      <div class="story-why">Cognition CEO Scott Wu denied Bloomberg's report that SpaceX attempted to acquire the Devin maker, following SpaceX's $60B Cursor acquisition. Cognition raised $1B at $25B in May and is now reportedly seeking a $40B valuation. Meanwhile, OpenAI is acquiring Windsurf for $3B. The coding agent space is consolidating at extraordinary valuations.</div>
+      <div class="story-forward">→ <strong>If</strong> Cognition reaches $40B without a completed exit, it becomes the most expensive private AI company that isn't a foundation model lab. The coding agent sector now has three consolidation paths: SpaceX/Cursor, OpenAI/Windsurf, and Cognition staying independent. Watch whether GitHub Copilot responds with an acquisition of its own — they're the incumbent being flanked from every direction.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/08/19/cognition-ceo-denies-report-that-spacex-tried-to-acquire-the-startup/">TechCrunch</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/982323/openai-hit-brakes-voluntary-pacing-ai">The Verge</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practitioner</div>
+        <div class="mention-title"><a href="https://newsletter.pragmaticengineer.com/p/from-chrome-devtools-to-ai-engineering">Addy Osmani on 14 years at Google and how AI agents change software engineering</a></div>
+        <div class="mention-desc">Chrome DevTools creator discusses how AI-assisted coding is reshaping developer skills, productivity patterns, and career paths. Practical lessons rather than hype.</div>
+        <div class="mention-sources">Sources: <a href="https://newsletter.pragmaticengineer.com/p/from-chrome-devtools-to-ai-engineering">Pragmatic Engineer</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Insight</div>
+        <div class="mention-title"><a href="https://thezvi.wordpress.com/2026/08/19/openai-takes-initial-steps-to-address-its-alignment-problems/">Zvi: OpenAI takes 'initial steps' on alignment — important but likely insufficient</a></div>
+        <div class="mention-desc">Zvi Mowshowitz argues OpenAI has serious alignment and governance failures, frames their recent moves as meaningful but inadequate first steps.</div>
+        <div class="mention-sources">Sources: <a href="https://thezvi.wordpress.com/2026/08/19/openai-takes-initial-steps-to-address-its-alignment-problems/">Zvi Mowshowitz</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Trend</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/08/19/ai-was-supposed-to-win-people-over-by-now-it-hasnt/">AI was supposed to win people over by now — it hasn't</a></div>
+        <div class="mention-desc">Consumer wariness of AI is growing even as adoption increases. Silicon Valley is discovering that widespread use doesn't automatically translate to trust.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/08/19/ai-was-supposed-to-win-people-over-by-now-it-hasnt/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Security</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/08/19/researchers-complain-that-openai-revoked-their-access-to-limited-cyber-program/">Researchers say OpenAI revoked their access to limited cyber program</a></div>
+        <div class="mention-desc">Security researchers report OpenAI pulled their Trusted Access for Cyber program access, raising questions about commitment to defensive cybersecurity partnerships.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/08/19/researchers-complain-that-openai-revoked-their-access-to-limited-cyber-program/">TechCrunch</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://www.alphaxiv.org/pdf/2608.09867v1">Encrypted reasoning traces may be portable across sessions — enabling new attack vectors</a></div>
+    <div class="to-watch-why">Researchers claim that encrypted reasoning blocks used by frontier model APIs are portable across sessions and users, enabling stolen reasoning traces, anti-distillation bypasses, and invisible prompt injection.</div>
+    <div class="to-watch-watchfor">Watch for: Whether OpenAI, Anthropic, or Google issue patches or acknowledgments. If confirmed, every API that passes reasoning state between calls has a new security boundary to defend.</div>
+    <div class="to-watch-sources">Sources: <a href="https://www.alphaxiv.org/pdf/2608.09867v1">alphaxiv (manually forwarded)</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Thursday August 20, 2026</div>
+    
+  </div>
+</div>
