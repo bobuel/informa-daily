@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Google joins the CUDA siege, and Anthropic's compute gets rationed"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Google joins the CUDA siege, and Anthropic's compute gets rationed</div>
+    <div class="header-date">Wednesday, October 21, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers/">Google follows Amazon with a PyTorch exit ramp off Nvidia GPUs</a></div>
+      <div class="story-why">A day after Amazon shipped TorchNeuron, Google released its own tool to make it easier for PyTorch developers to move workloads off Nvidia hardware. Two hyperscalers are now going after the same thing: not Nvidia's chips, but the software habit that keeps developers on them. What we don't have yet is any benchmark or adoption data, so this is a strategy signal, not proof the moat is cracking.</div>
+      <div class="story-forward">→ We first flagged this on Oct 20 when Amazon moved. <strong>If</strong> Microsoft follows with a Maia equivalent before year end, CUDA lock-in becomes a three-front problem and Nvidia's pricing power on inference is the first thing to soften. <strong>If</strong> neither tool shows real migration numbers by Q1, treat this as negotiating leverage rather than a shift.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers/">TechCrunch (Google)</a> · <a href="https://techcrunch.com/2026/10/19/amazon-is-taking-its-biggest-shot-at-nvidia-yet-with-new-torchneuron-dev-tool/">TechCrunch (Amazon TorchNeuron)</a> · 🔁 Developing story</div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/10/20/anthropics-cloud-partnerships-are-getting-messy/">Anthropic's cloud partners are reportedly rationing its compute ahead of the IPO</a></div>
+      <div class="story-why">TechCrunch reports Anthropic is struggling to get enough capacity from cloud providers that increasingly see it as a competitor, while its infrastructure spending climbs ahead of a planned November IPO. That reframes Monday's report of $45B Nscale talks: less an expansion play, more a hedge against landlords who also sell rival models. These are reported claims, not confirmed by Anthropic.</div>
+      <div class="story-forward">→ Builds on our Oct 19 IPO coverage. <strong>If</strong> the Nscale deal closes before the listing, expect Anthropic to pitch independent capacity as a core investor point. <strong>If</strong> the filing shows heavy concentration in AWS and Google, capacity risk becomes the main question analysts ask, ahead of model quality.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/10/20/anthropics-cloud-partnerships-are-getting-messy/">TechCrunch (cloud partnerships)</a> · <a href="https://techcrunch.com/2026/10/19/nscale-and-anthropic-are-reportedly-in-talks-for-yet-another-45-billion-compute-deal/">TechCrunch (Nscale talks)</a> · 🔁 Developing story</div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-policy">Policy</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/10/20/us-orders-federal-agencies-to-remove-chinas-deepseek-ai-from-their-systems/">US orders federal agencies to rip out DeepSeek, including products built on it</a></div>
+      <div class="story-why">Federal civilian agencies have been told to remove DeepSeek products and third-party services built on its technology, citing national security. The derivative-services clause is the part that matters: it reaches vendors who quietly fine-tuned or wrapped DeepSeek's open weights, not just DeepSeek's own apps. Nathan Lambert's roundup places it alongside new controls in both the US and China.</div>
+      <div class="story-forward">→ <strong>If</strong> the guidance defines 'built on' to include fine-tunes and distillations, expect federal contractors to start demanding model-lineage attestations, which helps US open-weight vendors like Nvidia and Ai2. Watch whether states or large regulated buyers copy the language within the next quarter.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/10/20/us-orders-federal-agencies-to-remove-chinas-deepseek-ai-from-their-systems/">TechCrunch</a> · <a href="https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek">Interconnects</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/">SpaceX says AI drove its first profitable quarter</a></div>
+      <div class="story-why">SpaceX reported Q3 revenue of $14.6B, up 161% year over year, and net income of $4.4B, crediting its Super Intelligence segment alongside Connectivity. Two outlets covered the same earnings release, so that's one data point, not two. The missing piece is the segment breakdown, which neither stored report includes.</div>
+      <div class="story-forward">→ <strong>If</strong> the AI segment is mostly internal or related-party compute rather than outside customers, the headline overstates demand. Watch for the segment split in any follow-up filing before reading this as evidence that AI revenue is paying for itself.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/">TechCrunch</a> · <a href="https://www.theverge.com/science/1014150/spacex-q3-2026-earnings">The Verge</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Acquisition</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%e2%81%a0-to-beef-up-its-biotech-business/">OpenAI buys Orchestra Bio to build out its life sciences stack</a></div>
+        <div class="mention-desc">The team folds into Rosalind, OpenAI's life sciences model, and its Workbench for planning and analyzing experiments. Another step in OpenAI's vertical push; deal terms weren't disclosed.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%e2%81%a0-to-beef-up-its-biotech-business/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practitioner</div>
+        <div class="mention-title"><a href="https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers">Is AI coding spend paying off? Pragmatic Engineer has data from 27 companies</a></div>
+        <div class="mention-desc">A rare multi-company look at whether rising AI spend changed shipping velocity and PR output. Worth reading for the method; we haven't verified the findings yet.</div>
+        <div class="mention-sources">Sources: <a href="https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers">Pragmatic Engineer</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Funding</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/">Eka Robotics valued at $1.45B on a physical AI model</a></div>
+        <div class="mention-desc">Its robot arm reportedly handles a wide range of objects smoothly. Lots of expert enthusiasm, but no independent performance data yet.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Research</div>
+        <div class="mention-title"><a href="https://huggingface.co/blog/ibm-research/altk-evolve-bc">IBM says learned memory tops τ²-bench without a frontier model</a></div>
+        <div class="mention-desc">ALTK-Evolve claims memory can stand in for model scale on customer-service agent tasks. It's a vendor-reported result, so wait for outside replication before relying on it.</div>
+        <div class="mention-sources">Sources: <a href="https://huggingface.co/blog/ibm-research/altk-evolve-bc">Hugging Face Blog</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://techcrunch.com/2026/10/20/otter-ai-raises-320-million-from-general-catalysts-growth-fund-for-its-meeting-tool/">Otter.ai's $320M is non-dilutive and tied to marketing results</a></div>
+    <div class="to-watch-why">The structure matters more than the product. General Catalyst's Customer Value Fund is lending against proven acquisition returns, not buying equity. That's a quiet alternative for AI apps with real revenue and shrinking appetite for dilution.</div>
+    <div class="to-watch-watchfor">Watch for: other AI application companies announcing revenue-linked growth capital instead of priced equity rounds.</div>
+    <div class="to-watch-sources">Sources: <a href="https://techcrunch.com/2026/10/20/otter-ai-raises-320-million-from-general-catalysts-growth-fund-for-its-meeting-tool/">TechCrunch</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Wednesday October 21, 2026</div>
+    
+  </div>
+</div>
