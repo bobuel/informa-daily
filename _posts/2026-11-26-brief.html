@@ -1,0 +1,151 @@
+---
+layout: report
+title: "The Riemann Proof Has Its Verdict. The Market Shrugged."
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">The Riemann Proof Has Its Verdict. The Market Shrugged.</div>
+    <div class="header-date">Thursday, November 26, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean and Mathlib certify the Alpöge–Claude proof of the Riemann Hypothesis</a></div>
+      <div class="story-why">On November 21 we said two Riemann proofs had zero verdicts. One now has a firm one: the Lean FRO and Mathlib Initiative jointly certified that Levent Alpöge's 17-million-line Lean library proves exactly Mathlib's statement of RH, checked by Lean's kernel plus several independent checkers, including two that are themselves formally proven sound. That is about as strong as machine verification gets. Human understanding is a separate question: the proof is enormous, and Alpöge credits Claude with key steps, including the idea at the heart of the argument. The rival human manuscript (Masullo, 940 pages) is, by its author's account, far from ready.</div>
+      <div class="story-forward">→ <strong>What changed:</strong> the doubt is no longer whether the proof is correct. It is what the method generalizes to. Alpöge says it already extends to GRH. <strong>If</strong> the human-readable digests (Rubinstein's guide, the MIT overview) shrink the argument fast, the 'AI does mathematics humans can follow' story holds. <strong>If not</strong>, expect a long fight over whether verified-but-unread proofs count as understanding. Ignore the P vs NP prediction-market spike. That is noise.</div>
+      <div class="story-sources">Sources: <a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean community blog</a> · <a href="https://thezvi.wordpress.com/2026/11/25/claude-and-levent-alpoge-prove-the-riemann-hypothesis/">Zvi Mowshowitz</a> · <a href="https://simonwillison.net/2026/Nov/25/scott-aaronson/">Simon Willison (Aaronson)</a> · <a href="https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/">Latent Space</a></div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-policy">Policy</div>
+      <div class="story-headline"><a href="https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats">42 state AGs move to stop Character.AI from auctioning users' chat histories</a></div>
+      <div class="story-why">In Character.AI's Chapter 11, a coalition of 42 attorneys general is objecting to a proposed sale they say includes private conversations from more than 21 million U.S. accounts, 2.1 million of them registered to minors. These are the AGs' figures and the sale has not happened. The bankruptcy court decides. The real question is new: are AI conversation logs an asset a failing company can sell?</div>
+      <div class="story-forward">→ <strong>If</strong> the court lets the chats be sold, even in anonymized form, every consumer AI company's privacy policy becomes a negotiating position in its eventual bankruptcy, and enterprise buyers will start demanding data-deletion clauses that survive insolvency. <strong>If</strong> the AGs win, chat logs get treated more like health records than like customer lists. Either way, expect this to show up in state AI privacy bills next session.</div>
+      <div class="story-sources">Sources: <a href="https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats">The Verge</a> · <a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">TechCrunch</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/">Nvidia stops backstopping unfinished data centers, and neoclouds feel the squeeze</a></div>
+      <div class="story-why">TechCrunch reports Nvidia won't backstop AI data centers until they're nearly ready to run, just as neoclouds report construction delays and costlier debt. That moves risk from the chip vendor back onto developers and their lenders. Coming the same week Anthropic traded below its IPO price, it's a second sign that capital is getting pickier about AI infrastructure. Demand itself isn't falling.</div>
+      <div class="story-forward">→ The bottleneck has moved from financing to finished buildings with power. <strong>Watch</strong> neocloud debt spreads and any delayed capacity dates at CoreWeave-style operators. <strong>If</strong> delays spread, frontier labs face tighter compute in 2027, and rationing like OpenAI's new usage meter (below) becomes the norm rather than an exception.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/">OpenAI merges ChatGPT Chat and Work under one meter, and heavy users will hit limits sooner</a></div>
+      <div class="story-why">OpenAI is folding the Chat and Work experiences into one ChatGPT with a single usage meter, and says heavy users may run out sooner. Specific limits weren't disclosed. The product merge is ordinary. The meter matters more: agentic work sessions burn far more compute than chat, and OpenAI is now pricing them against the same allowance.</div>
+      <div class="story-forward">→ This is compute rationing presented as simplification. <strong>If</strong> Anthropic and Google keep separate, more generous agent allowances, power users have a clear reason to switch. <strong>Watch</strong> for a higher-priced tier aimed at the people who hit the cap first.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Policy</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/">New York bans AI chatbot toys for five years</a></div>
+        <div class="mention-desc">A concrete state restriction driven by Common Sense Media's safety findings. Alongside the Character.AI fight, child safety is where state AI rules actually get made.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Labs</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/">Amodei calls claims he'd surrender human control to AI 'absurd'</a></div>
+        <div class="mention-desc">Rhetoric between labs, but the timing matters: it lands the same week a Claude-assisted RH proof was certified and labs are openly automating their own research.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Enterprise</div>
+        <div class="mention-title"><a href="https://gradientflow.com/what-is-an-agent-data-runtime/">Ben Lorica: agents need an 'agent data runtime'</a></div>
+        <div class="mention-desc">A useful framing. Once agents act on data, the failures come from stale records, inconsistent definitions and wrong permissions, not the model. Analysis, not a product.</div>
+        <div class="mention-sources">Sources: <a href="https://gradientflow.com/what-is-an-agent-data-runtime/">Gradient Flow</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Engineering</div>
+        <div class="mention-title"><a href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in">How Anthropic builds software: rewriting Claude's API in Rust</a></div>
+        <div class="mention-desc">Pragmatic Engineer talks with Katelyn Lesse about agent-heavy engineering inside Anthropic. Worth a listen if you're redesigning your own review workflow, otherwise skip.</div>
+        <div class="mention-sources">Sources: <a href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in">Pragmatic Engineer</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/">Amazon and Meta reportedly negotiating an end to the Muse agent blockade</a></div>
+    <div class="to-watch-why">After two months of Amazon blocking Meta's Muse agent, the reported talks are the first sign that platform access for shopping and browsing agents will be settled by bilateral deals, not open standards. These are reported talks, with no terms.</div>
+    <div class="to-watch-watchfor">Watch for: Whether a deal includes revenue share or rate limits. If it does, it becomes the template every retailer uses to charge agents for access, and independent agents without leverage get locked out.</div>
+    <div class="to-watch-sources">Sources: <a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/">TechCrunch</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Thursday November 26, 2026</div>
+    
+  </div>
+</div>

@@ -1,0 +1,151 @@
+---
+layout: report
+title: "A quiet holiday weekend. The useful signal is about what agents cost to run."
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">A quiet holiday weekend. The useful signal is about what agents cost to run.</div>
+    <div class="header-date">Monday, November 30, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment">Agent bills are driven by the loop, not the thinking</a></div>
+      <div class="story-why">VentureBeat argues most production agent spend comes from re-sending system prompts, tool definitions, history and tool outputs on every step, not from the hard decisions. The fix it points to is routing routine steps to cheaper models and saving frontier models for judgment calls. This is the only genuinely new substantive item since Saturday, and it lines up with OpenAI moving ChatGPT to a single usage meter last week, where heavy users may hit limits sooner. Evidence limit: only the article snippet is stored.</div>
+      <div class="story-forward">→ <strong>If</strong> per-step context cost is the real bill, the winners are orchestration layers that cache, compress and route, not whoever has the best single model. Watch for OpenAI, Anthropic and Google to compete on cached-token pricing and routing defaults in Q1. Practical takeaway: before choosing a model for an agent, measure tokens per loop step.</div>
+      <div class="story-sources">Sources: <a href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment">VentureBeat</a> · <a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/">TechCrunch</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://thesequence.substack.com/p/the-sequence-radar-982-last-week">Cheaper capability, tougher valuations: GLM-5.4, Sierra and ElevenLabs</a></div>
+      <div class="story-why">TheSequence's weekly wrap frames the week around Zhipu's GLM-5.4 release as more evidence that model capability keeps getting cheaper, alongside valuation tests at Sierra and ElevenLabs. Read together, the pressure is on application companies to show margins that survive cheaper models. Evidence limit: only the teaser is stored, so the specific figures behind the valuation claims are unverified here.</div>
+      <div class="story-forward">→ <strong>If</strong> Chinese open-weight releases like GLM keep closing the gap at lower prices, app-layer valuations get repriced on retention and margin, not model access. Watch whether Sierra or ElevenLabs disclose revenue or raise flat in the next round. We would change this view if either posts a clear up-round on usage growth.</div>
+      <div class="story-sources">Sources: <a href="https://thesequence.substack.com/p/the-sequence-radar-982-last-week">TheSequence</a> · <a href="https://thesequence.substack.com/p/the-sequence-opinion-issue-980-a">TheSequence Opinion</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://thezvi.wordpress.com/2026/11/28/openai-somewhat-embeds-good-evaluators/">Week arc: frontier labs are now defending trust in public</a></div>
+      <div class="story-why">Last week Anthropic denied Claude is trained to sabotage work, Dario Amodei called claims he would surrender human control 'absurd', and OpenAI matched Anthropic's pledge with embedded independent evaluators (four assessors, first phase, signed November 16). Nothing new landed over the weekend. The pattern matters more than any single item: trust claims are becoming competitive positioning.</div>
+      <div class="story-forward">→ We flagged this cluster on November 26 and 29. <strong>If</strong> the embedded-evaluator programs publish findings with real access detail, they become a procurement checkbox enterprises will ask other vendors for. If they stay vague, treat them as PR. Watch for the first evaluator report from either lab.</div>
+      <div class="story-sources">Sources: <a href="https://thezvi.wordpress.com/2026/11/28/openai-somewhat-embeds-good-evaluators/">Zvi Mowshowitz</a> · <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">TechCrunch</a> · <a href="https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/">TechCrunch</a> · corpus synthesis · 🔁 Developing story</div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/">Week arc: compute supply is the bottleneck, again</a></div>
+      <div class="story-why">Two separate stories last week point the same way. Nvidia told partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as U.S. export enforcement tightens, and neoclouds report construction delays and costlier debt while Nvidia won't backstop sites until they are nearly ready. No new evidence over the weekend; duration and scope of the shipment pause are still unstated.</div>
+      <div class="story-forward">→ We first flagged the shipment pause on November 26. <strong>If</strong> the pause lasts past December, expect Southeast Asian capacity plans to slip and more demand to land on U.S. neoclouds that already can't build fast enough. Watch for a formal Commerce rule or an Nvidia statement on duration.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/">TechCrunch</a> · <a href="https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/">TechCrunch</a> · corpus synthesis · 🔁 Developing story</div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Privacy</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/">AI recording of private conversations is going mainstream</a></div>
+        <div class="mention-desc">A hedge fund manager secretly recording dates with AI tools is an anecdote, but it lands the same week Nothing previewed Ear Note earbuds (December 8) whose case records, transcribes and summarizes conversations. Consent norms are lagging the hardware.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/">TechCrunch</a> · <a href="https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal">The Verge</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Research</div>
+        <div class="mention-title"><a href="https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents">Where scientists draw the line on AI agents</a></div>
+        <div class="mention-desc">Allen AI looks at which research tasks scientists will hand to agents. Worth a read given last week's flood of AI math results. Evidence limit: title only stored.</div>
+        <div class="mention-sources">Sources: <a href="https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents">Hugging Face Blog (AI2)</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Robotics</div>
+        <div class="mention-title"><a href="https://thesequence.substack.com/p/the-sequence-robotics-issue-981-how">How NVIDIA Isaac turns practice into robot skills</a></div>
+        <div class="mention-desc">An explainer on Isaac's simulation, learned policies and control loops. Background, not news; useful if robotics training pipelines are on your radar.</div>
+        <div class="mention-sources">Sources: <a href="https://thesequence.substack.com/p/the-sequence-robotics-issue-981-how">TheSequence</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Safe to Skip</div>
+        <div class="mention-title"><a href="https://thezvi.wordpress.com/2026/11/26/ai-196-the-return/">Zvi's weekly and monthly roundups</a></div>
+        <div class="mention-desc">AI #196 and Monthly Roundup #48 (mostly non-AI) add no new facts beyond what you've already seen here. Skip unless you want his commentary.</div>
+        <div class="mention-sources">Sources: <a href="https://thezvi.wordpress.com/2026/11/26/ai-196-the-return/">Zvi Mowshowitz</a> · <a href="https://thezvi.wordpress.com/2026/11/29/monthly-roundup-48-november-2026/">Zvi Mowshowitz</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats">Character.AI's chat-data sale in bankruptcy court</a></div>
+    <div class="to-watch-why">42 state AGs are trying to block the sale of chat histories from more than 21 million U.S. accounts (their figures). The ruling will set an early precedent for whether conversational data is a sellable asset when an AI company fails.</div>
+    <div class="to-watch-watchfor">Watch for: the bankruptcy court's ruling on the AG objection and whether a buyer agrees to purge or ring-fence minors' data.</div>
+    <div class="to-watch-sources">Sources: <a href="https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats">The Verge</a> · <a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">TechCrunch</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Monday November 30, 2026</div>
+    
+  </div>
+</div>

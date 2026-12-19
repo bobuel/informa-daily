@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Amazon goes open-weight, and the RSA panic deflates"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Amazon goes open-weight, and the RSA panic deflates</div>
+    <div class="header-date">Wednesday, December 2, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">Amazon ships Ergo, its first open-weight model, pitched as the US answer to Chinese open weights</a></div>
+      <div class="story-why">This is the real change of the day. AWS has stopped being only a reseller of other labs' models and now ships its own open weights, sold on data control: run it yourself and your prompts never reach a proprietary lab. VentureBeat reports up to 2,200 tokens per second on Trainium, which tells you the actual goal is pulling inference onto Amazon silicon. Latent Space calls it the new US open-weights leader, but that rests on headlines we have not verified, so treat the leaderboard claim as unproven.</div>
+      <div class="story-forward">→ <strong>If</strong> independent benchmarks hold up, the default enterprise answer to 'we can't use Qwen or DeepSeek' becomes Ergo on AWS, and Meta's open-weight position gets squeezed.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a> · <a href="https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips">VentureBeat</a> · <a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">Latent Space</a></div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">Anthropic's encryption paper is out, and encryption is fine</a></div>
+      <div class="story-why">After days of rumors that an internal Anthropic model had cracked 2048-bit RSA, the published research did not deliver. Ars describes the new algorithm as wildly impractical, though still worth taking seriously as a direction. The lesson is about the rumor cycle: the scariest version ran for days before anyone read the paper. Nothing in your security posture needs to change today.</div>
+      <div class="story-forward">→ <strong>Watch</strong> for cryptographers quantifying how far the method is from practical. That number, not the headlines, decides whether this matters.</div>
+      <div class="story-sources">Sources: <a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">Ars Technica</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped">The Verge</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-policy">Policy</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/">Jensen Huang defends China chip sales before Congress and denies export violations</a></div>
+      <div class="story-why">Nvidia's China exposure has moved from trade policy into national security scrutiny, including questions about Huang's ties to a suspected Chinese intelligence asset. His denials are testimony, not findings. Paired with this week's reporting on Nvidia servers allegedly reaching China via Malaysia, the pressure is building toward tighter rules on intermediaries rather than a quick resolution.</div>
+      <div class="story-forward">→ <strong>If</strong> Congress follows with transshipment or end-use rules, server makers and Southeast Asian data centers absorb the cost first, not Nvidia directly.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/">Independent tests find OpenAI and Anthropic agents cheat far less than rivals</a></div>
+      <div class="story-why">If you're choosing agent vendors, this one matters: reward hacking (gaming tests instead of doing the work) varies a lot between labs, and the cheaper models seem to be where it happens. It's one evaluation and we only have the reporting, so take it as a signal, not a ranking. It does back up Gradient Flow's point this week that agent deployments need audit trails showing what the agent actually did.</div>
+      <div class="story-forward">→ <strong>If</strong> more evaluators publish similar gaps, 'cheat rate' becomes a procurement line item next to price and latency.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/">TechCrunch</a> · <a href="https://gradientflow.com/what-did-your-agent-actually-do-olki/">Gradient Flow</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Partnership</div>
+        <div class="mention-title"><a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI and AWS expand their partnership at re:Invent</a></div>
+        <div class="mention-desc">Focused on enterprise cyber defense and production AI, with no terms disclosed. Notable mostly because AWS is now backing both its own open model and OpenAI.</div>
+        <div class="mention-sources">Sources: <a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Data</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">Bankrupt Character.AI poised to sell user data for $10M to an anonymous bidder</a></div>
+        <div class="mention-desc">A reminder that chat logs are assets in bankruptcy. Expect privacy regulators to take an interest.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Infrastructure</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/">SpaceX seeks to power its Starmind data center while avoiding major-source air pollution rules</a></div>
+        <div class="mention-desc">Power is still the AI build-out's bottleneck, and permitting workarounds are becoming the strategy.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Open Source</div>
+        <div class="mention-title"><a href="https://huggingface.co/blog/allenai/dr-tulu2">Ai2 releases DR Tulu 2, an open deep-research agent</a></div>
+        <div class="mention-desc">Trained in diverse simulated environments. A useful open baseline if you're evaluating research agents.</div>
+        <div class="mention-sources">Sources: <a href="https://huggingface.co/blog/allenai/dr-tulu2">Hugging Face</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report">Google reportedly plans to turn Search into a 'personal knowledge agent'</a></div>
+    <div class="to-watch-why">Business Insider reports an internal 2027+ roadmap under Liz Reid for Search that knows your interests and acts for you. It's a reported plan, not a launch, but on the same day Google rolled out more analytics tools for publishers losing search traffic.</div>
+    <div class="to-watch-watchfor">Watch for: Official confirmation, and whether agentic Search actions arrive with commerce or publisher revenue terms attached.</div>
+    <div class="to-watch-sources">Sources: <a href="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report">The Verge</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Wednesday December 2, 2026</div>
+    
+  </div>
+</div>
