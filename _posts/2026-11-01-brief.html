@@ -1,0 +1,151 @@
+---
+layout: report
+title: "A ChatGPT preview bug opened the door to account takeover"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">A ChatGPT preview bug opened the door to account takeover</div>
+    <div class="header-date">Sunday, November 1, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/">Researchers chained a ChatGPT HTML preview flaw into full account takeover</a></div>
+      <div class="story-why">Parameter Labs showed that ChatGPT's sandboxed HTML preview (formerly Canvas) could be escaped through a third-party math keyboard library that listened to postMessage from the iframe, letting an attacker take over the victim's account. The lesson is bigger than one bug: every rendered artifact a model produces is now an attack surface, and sandboxing is only as strong as the libraries loaded inside it. Patch status and real-world exploitation were not stated in what we have.</div>
+      <div class="story-forward">→ <strong>If</strong> OpenAI confirms a fix and a bounty payout, treat it as closed. If similar chains appear in Claude Artifacts or Gemini Canvas, assume this is a class of bug, not an incident.</div>
+      <div class="story-sources">Sources: <a href="https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/">Simon Willison</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/">OpenAI reportedly cut the target for its new funding round</a></div>
+      <div class="story-why">TechCrunch, citing other reporting, says OpenAI lowered the size of its latest round, implying investor demand came in below plan. On its own it is thinly sourced (headline and snippet only, no figures). It matters because it lands the same week Google's stock fell on AI Mode cannibalizing Search and Nvidia was reported weighing a debt backstop for Nscale. Three separate signals now point the same way: capital is getting pickier about AI spend.</div>
+      <div class="story-forward">→ <strong>If</strong> the final round closes at a lower valuation or with heavier strategic (vendor) money, the market is repricing frontier labs. If it closes at the original size, this was negotiation noise.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-policy">Policy</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/">NAACP's Clean Air Act suit over xAI's data center survives to the next stage</a></div>
+      <div class="story-why">A judge let the NAACP's lawsuit alleging Clean Air Act violations at xAI's data center proceed. Nothing is proven yet, but surviving early dismissal means discovery, and discovery is where on-site gas turbine permitting gets examined in public. Local environmental law is becoming a real constraint on how fast AI compute can be stood up.</div>
+      <div class="story-forward">→ <strong>If</strong> discovery produces emissions data or an injunction request, expect other operators running temporary on-site power to face copycat suits.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://latent.space/p/arca/">Arca runs agents on financial work that spans days, not turns</a></div>
+      <div class="story-why">Latent Space's interview with Arca's head of AI describes agents with persistent memory and a custom harness running workflows over multiple days, with the agent prompting humans when it needs input. It is one practitioner's account, not a benchmark, but it fits the pattern we keep seeing: serious deployments are building their own harness and memory layer rather than using off-the-shelf agent frameworks.</div>
+      <div class="story-forward">→ <strong>If</strong> more finance and ops teams describe custom harnesses, the value is shifting from the model to the orchestration and state layer.</div>
+      <div class="story-sources">Sources: <a href="https://latent.space/p/arca/">Latent Space</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Open Models</div>
+        <div class="mention-title"><a href="https://venturebeat.com/orchestration/open-weight-ai-models-are-getting-cheaper-and-better-heres-how-to-use-them-without-taking-on-the-cost-of-running-them">VentureBeat: open-weight models keep getting cheaper and better</a></div>
+        <div class="mention-desc">A Linux/Windows framing of open and closed coexisting. Directionally right, nothing new; skip unless you are choosing a hosted open-model provider.</div>
+        <div class="mention-sources">Sources: <a href="https://venturebeat.com/orchestration/open-weight-ai-models-are-getting-cheaper-and-better-heres-how-to-use-them-without-taking-on-the-cost-of-running-them">VentureBeat</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Positioning</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/">Apple's CEO: no shipping AI for AI's sake</a></div>
+        <div class="mention-desc">Messaging, not strategy. No product or roadmap change attached. Safe to ignore.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Shutdown</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/">Privacy-focused assistant Ollie is shutting down</a></div>
+        <div class="mention-desc">A small startup squeezed by a crowded assistant market. A data point on consumer assistant consolidation, not a turning point.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Release</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Oct/31/datasette-llm/">datasette-llm 0.1a9 picks up LLM's default model</a></div>
+        <div class="mention-desc">Minor UX fix so Datasette Agent starts without model config. Willison says bigger Datasette Agent upgrades are coming; that is the part worth watching.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Oct/31/datasette-llm/">Simon Willison</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/">Is AI infrastructure financing starting to wobble?</a></div>
+    <div class="to-watch-why">In one week: Google's sharp drop on AI Mode eating Search, Nvidia reportedly weighing a cosigner role on Nscale's data center debt, and OpenAI reportedly trimming its round. Each is single-sourced or early. Together they suggest lenders and investors want more protection before funding AI capex. This is a signal, not a bear market.</div>
+    <div class="to-watch-watchfor">Watch for: Final terms on OpenAI's round, whether Nvidia's Nscale backstop is confirmed, and any hyperscaler capex guidance cut in November earnings commentary.</div>
+    <div class="to-watch-sources">Sources: <a href="https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/">TechCrunch</a> · <a href="https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/">TechCrunch</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Sunday November 1, 2026</div>
+    
+  </div>
+</div>

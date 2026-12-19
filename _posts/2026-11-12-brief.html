@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Google Turns Decision Models Into a Price War"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Google Turns Decision Models Into a Price War</div>
+    <div class="header-date">Thursday, November 12, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://venturebeat.com/technology/googles-gemini-decision-1-model-scores-up-to-1-000-questions-in-one-api-call">Google enters decision models, and the API is already a commodity</a></div>
+      <div class="story-why">Google DeepMind released the Gemini Decisions API, which scores up to 1,000 small judgments per call with confidence scores across mixed inputs like forms, photos and call notes. Simon Willison notes the interface nearly mirrors Jev's, and the price matches OpenAI's GPT-6 Luna decision model at 10 cents per million input tokens with free output. Jev stays cheapest at 4.2 cents. Gemini's real differentiator is that it is the only fully multimodal option.</div>
+      <div class="story-forward">→ <strong>If</strong> three vendors ship the same interface at near-identical prices, the moat moves from the API to calibration: do the confidence scores hold up under audit on real triage work like claims routing? Watch whether Jev cuts price again and whether any enterprise publishes calibration numbers. Without that evidence, this stays a prototype category.</div>
+      <div class="story-sources">Sources: <a href="https://venturebeat.com/technology/googles-gemini-decision-1-model-scores-up-to-1-000-questions-in-one-api-call">VentureBeat</a> · <a href="https://simonwillison.net/2026/Nov/11/gemini-decisions-api/">Simon Willison</a> · <a href="https://latent.space/p/ainews-d-day-decision-models-day/">Latent Space AINews</a> · <a href="https://latent.space/p/jev-revolution/">Latent Space</a></div>
+      <div class="story-count">(4 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://venturebeat.com/security/attackers-breached-the-fireworks-ai-storage-where-notion-ai-chats-sat-outside-zero-data-retention">Notion AI chats were stolen from Fireworks AI storage that was supposed to be zero-retention</a></div>
+      <div class="story-why">VentureBeat reports attackers breached Fireworks AI storage holding Notion AI chat transcripts, even though Fireworks documents zero data retention by default. Breach scope, timing and why the data sat outside ZDR are not yet established. The lesson does not depend on those details: zero retention is a default setting, not an architectural guarantee, and inference subprocessors are part of your attack surface.</div>
+      <div class="story-forward">→ This is the second AI tooling data exposure in two days, after the Grok Build leak. <strong>If</strong> Notion or Fireworks confirm the retention was a configuration exception, expect enterprise buyers to start demanding subprocessor-level retention audits instead of vendor attestations. If you use Notion AI, check its subprocessor list and workspace AI data settings now.</div>
+      <div class="story-sources">Sources: <a href="https://venturebeat.com/security/attackers-breached-the-fireworks-ai-storage-where-notion-ai-chats-sat-outside-zero-data-retention">VentureBeat</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/">OpenAI's first $10B quarter lands as Anthropic's roadshow opens</a></div>
+      <div class="story-why">OpenAI's quarterly revenue reportedly topped $10B for the first time, nearly 50% above the $6.7B recorded in Q2. The figure is reported, not confirmed by the company. On the same day, Anthropic opened its IPO roadshow, and the video adds new detail: Claude is trained and served across AWS Trainium, Google TPUs, Nvidia GPUs and AMD GPUs.</div>
+      <div class="story-forward">→ We have tracked this since the S-1 on Oct 20 and the $70 to $78 price range on Nov 10. The multi-chip disclosure is Anthropic's answer to the compute squeeze the S-1 exposed. <strong>If</strong> the book prices above the range, OpenAI's reported quarter becomes the yardstick investors use for both labs. Watch for final pricing and whether OpenAI confirms the number.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/">TechCrunch</a> · <a href="https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/">Simon Willison</a> · 🔁 Developing story</div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents">United blocks AI agents from booking flights, and agent commerce hits the merchant wall</a></div>
+      <div class="story-why">United says it will not let personal AI assistants book tickets, citing privacy and regulatory concerns, while noting few customers have tried, per the WSJ. DoorDash and others report little agent booking activity so far. That contrasts with OpenAI's verified Business Agents in ChatGPT on Nov 10, where the merchant runs the agent.</div>
+      <div class="story-forward">→ The pattern: businesses accept agents they verify and control, and refuse agents they don't. <strong>If</strong> other airlines follow United, consumer do-it-for-me agents get routed through sanctioned merchant channels like ChatGPT business profiles, which hands leverage to whoever runs verification. Watch whether Delta or American takes a public position.</div>
+      <div class="story-sources">Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents">The Verge</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub">The Verge (Business Agents)</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Infrastructure</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/">CoreWeave is funding growth with customer prepayments and shorter contracts</a></div>
+        <div class="mention-desc">Q3 results show more reliance on prepayments, contract-specific borrowing and shorter deals that could carry higher prices. That is a financing-strain signal for GPU clouds. Separately, TechCrunch argues much announced data center capacity may never be built.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/">TechCrunch</a> · <a href="https://techcrunch.com/video/why-the-data-center-you-dread-might-never-even-be-built/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Funding</div>
+        <div class="mention-title"><a href="https://latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate/">Mercor reportedly raises $750M at a $20B valuation, Fractile raises $720M</a></div>
+        <div class="mention-desc">Mercor's round is reported with a $3B run rate (headline claim, not verified here). UK chip startup Fractile is now one of the best-funded purpose-built AI chip makers. Money keeps flowing to the picks and shovels: expert data and inference silicon.</div>
+        <div class="mention-sources">Sources: <a href="https://latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate/">Latent Space AINews</a> · <a href="https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Safety</div>
+        <div class="mention-title"><a href="https://thezvi.wordpress.com/2026/11/11/fable-and-mythos-5-2-the-system-card/">Zvi reads the Fable and Mythos 5.2 system card</a></div>
+        <div class="mention-desc">A close read of what is new in Anthropic's latest card, with Mythos 5.2 billed as the most powerful model available. Worth it if you track safety disclosures ahead of the IPO; his specific findings are not verified here.</div>
+        <div class="mention-sources">Sources: <a href="https://thezvi.wordpress.com/2026/11/11/fable-and-mythos-5-2-the-system-card/">Zvi Mowshowitz</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Governance</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/">Jensen Huang faces a second affair allegation, this time with an Nvidia subordinate</a></div>
+        <div class="mention-desc">These are allegations, and no company response is verified here. The earlier story carries national-security framing; this one is a workplace-governance question. It matters only if Nvidia's board acts. Until then, safe to skim.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/">TechCrunch</a> · <a href="https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/">TechCrunch timeline</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/">Hugging Face warns cyberattacks could make open source AI less open</a></div>
+    <div class="to-watch-why">Irene Solaiman says rising attacks on open AI platforms may force tighter restrictions. It is a warning, not a policy change, but with Fireworks and Grok Build this week, security pressure is building across the stack.</div>
+    <div class="to-watch-watchfor">Watch for: any new verification or gating requirement for model uploads or downloads on Hugging Face.</div>
+    <div class="to-watch-sources">Sources: <a href="https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/">TechCrunch</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Thursday November 12, 2026</div>
+    
+  </div>
+</div>

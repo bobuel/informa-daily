@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Mistral puts a near-frontier model in your own hands"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Mistral puts a near-frontier model in your own hands</div>
+    <div class="header-date">Friday, October 30, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://venturebeat.com/technology/mistral-large-4-le-chonk-arrives-as-the-top-open-model-outside-china-with-improved-coding-performance-and-63-lower-cost-per-task">Mistral releases open weights for trillion-parameter Large 4</a></div>
+      <div class="story-why">The real change is control, not capability. Independent tests cited by VentureBeat show only a small overall gain over the preview, but 63% lower cost-per-task and fewer fabricated answers. That makes Large 4 the strongest self-hostable model outside China, and Mistral is pitching it squarely at security teams who will not send sensitive telemetry to a closed API. Note the custom license: open weights is not the same as open source.</div>
+      <div class="story-forward">→ <strong>If</strong> enterprises actually deploy it for cyber defense, the closed labs' argument that their best security models must stay gated (see Gemini 4 Carbon yesterday) gets harder to sustain. Watch the license terms before building on it.</div>
+      <div class="story-sources">Sources: <a href="https://venturebeat.com/technology/mistral-large-4-le-chonk-arrives-as-the-top-open-model-outside-china-with-improved-coding-performance-and-63-lower-cost-per-task">VentureBeat</a> · <a href="https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/">TechCrunch</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://www.marktechpost.com/2026/10/29/infini-ai-lab-hermit-harness-adapter-framework/">Hermit trains the agent's harness instead of the model</a></div>
+      <div class="story-why">Infini-AI-Lab's Hermit (Apache-2.0) freezes both the model and the agent harness, then learns an external adapter of instructions, skills, memory and tools that exports to Codex, Claude Code, Pi and Hermes. The idea is sound and directly relevant to how agent setups like yours improve over time. The evidence is thin: gains are self-reported, mostly single runs, all on one model (GLM 5.3 Flash).</div>
+      <div class="story-forward">→ <strong>If</strong> someone reproduces the gains on Claude or GPT-class models, harness tuning becomes a portable layer you own, independent of which model vendor you use. Until then, treat it as a promising experiment.</div>
+      <div class="story-sources">Sources: <a href="https://www.marktechpost.com/2026/10/29/infini-ai-lab-hermit-harness-adapter-framework/">MarkTechPost (forwarded by you)</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://openai.com/index/how-we-detect-frontier-model-misalignment">OpenAI publishes how it monitors frontier models for misalignment, plus a new Model Spec</a></div>
+      <div class="story-why">Two same-day posts: one on layered monitoring to catch misaligned or unauthorized agent behavior before incidents escalate, and a rewritten Model Spec built around five core values including human agency and faithfulness to intent. The timing matters more than the content we have so far. With Anthropic's S-1 public and agents taking real actions, labs are now documenting oversight as a selling point. Neither post, from what we hold, includes incident data.</div>
+      <div class="story-forward">→ <strong>If</strong> OpenAI later publishes actual detection rates or incidents caught, this becomes evidence. Without that, it is a policy statement.</div>
+      <div class="story-sources">Sources: <a href="https://openai.com/index/how-we-detect-frontier-model-misalignment">OpenAI: Misalignment detection</a> · <a href="https://openai.com/index/updated-model-spec">OpenAI: Updated Model Spec</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://simonwillison.net/2026/Oct/29/api-credits/">OpenAI matches Anthropic: paid ChatGPT plans now include API credits</a></div>
+      <div class="story-why">$100, $200 and $500/month ChatGPT subscribers now get an equal amount of API credit for one organization, copying the benefit Anthropic gave Max and Team plans earlier this month. For heavy users this collapses the line between consumer subscription and developer spend, and makes small demos and personal agents effectively prepaid. It is a retention move in a price war, not a new capability.</div>
+      <div class="story-forward">→ <strong>If</strong> you pay for both, check whether your API usage can move onto these credits. Watch for Google to follow with Gemini plans.</div>
+      <div class="story-sources">Sources: <a href="https://simonwillison.net/2026/Oct/29/api-credits/">Simon Willison</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Deal</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/">OpenAI-backed Thrive Holdings buys ADT for $15.3B</a></div>
+        <div class="mention-desc">An AI roll-up buying a legacy services company to inject AI into it. The size is the signal: this playbook has moved from small firms to a $15B incumbent.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Acquisition</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/29/deepgram-acquires-pipecat-maker-daily-to-bolster-its-voice-ai-infrastructure/">Deepgram acquires Daily, maker of open-source Pipecat</a></div>
+        <div class="mention-desc">Voice-agent infrastructure is consolidating. If you build on Pipecat, watch whether it stays vendor-neutral.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/29/deepgram-acquires-pipecat-maker-daily-to-bolster-its-voice-ai-infrastructure/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Infrastructure</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/">Jassy says AWS will be a $1T business, after heavy capex</a></div>
+        <div class="mention-desc">A long-range target, not a result. Pairs with Microsoft's $10B OpenAI revenue disclosure: hyperscalers are asking investors to keep funding the buildout.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Policy</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/29/u-s-investigated-chinese-spy-plot-aimed-at-nvidia-ceo/">US investigated alleged Chinese spy plot aimed at Nvidia's CEO</a></div>
+        <div class="mention-desc">Anonymously sourced via the NYT, tied to a Singapore cloud firm accused of smuggling Nvidia chips. Unconfirmed, but it adds pressure for tighter export enforcement.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/29/u-s-investigated-chinese-spy-plot-aimed-at-nvidia-ceo/">TechCrunch</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://thezvi.wordpress.com/2026/10/29/ai-192-anthropic-is-going-public/">Anthropic's S-1 numbers</a></div>
+    <div class="to-watch-why">The S-1 is filed but share price and many figures are still blank. The amended filings will be the first audited look at a frontier lab's revenue, compute costs and margins.</div>
+    <div class="to-watch-watchfor">Watch for: An S-1/A with pricing and financials. Gross margin after compute is the number that tells you whether frontier labs are businesses yet.</div>
+    <div class="to-watch-sources">Sources: <a href="https://thezvi.wordpress.com/2026/10/29/ai-192-anthropic-is-going-public/">Zvi Mowshowitz</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Friday October 30, 2026</div>
+    
+  </div>
+</div>
