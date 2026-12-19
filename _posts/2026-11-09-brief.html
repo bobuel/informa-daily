@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Back after a dark week: automated security work is the real story"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Back after a dark week: automated security work is the real story</div>
+    <div class="header-date">Monday, November 9, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://openai.com/index/a-thousand-fewer-paths-to-root/">OpenAI says an autonomous pipeline found and patched 948 Linux root-escalation bugs</a></div>
+      <div class="story-why">This is the most consequential item in the queue, and you flagged it yourself. OpenAI describes a pipeline, built on an upcoming cyber-focused model, that discovers, validates, exploits and patches vulnerabilities. In one run it reportedly handled 948 Linux local privilege escalation bugs for about $1.2M in API spend. Those are OpenAI's own figures. What matters is the unit economics: if they hold up, the cost of finding exploitable bugs has dropped faster than the capacity of maintainers to review fixes.</div>
+      <div class="story-forward">→ <strong>If</strong> upstream kernel maintainers accept a meaningful share of these patches, the bottleneck in security moves from discovery to review and disclosure. If acceptance is low, this is a capability demo, not a defensive win. Patch acceptance is the evidence to wait for.</div>
+      <div class="story-sources">Sources: <a href="https://openai.com/index/a-thousand-fewer-paths-to-root/">OpenAI</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/">Anthropic reportedly says it is close to recursive self-improvement capability</a></div>
+      <div class="story-why">TechCrunch reports Anthropic warned it is very close to RSI, meaning AI that meaningfully speeds up its own development. Treat the headline carefully: the stored coverage is mostly background, and Anthropic's exact wording and evidence were not captured. A lab saying this about itself still matters, because it is the kind of statement that feeds directly into safety commitments and regulation arguments.</div>
+      <div class="story-forward">→ <strong>If</strong> Anthropic's primary statement ties this to a specific threshold in its own safety framework, expect it to trigger tighter internal controls and become a reference point in the frontier regulation debate. If it is looser framing, the headline overstated it.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://openai.com/index/grid-protectors-program">OpenAI tries to buy local consent for data centers with grid guarantees</a></div>
+      <div class="story-why">OpenAI's Grid Protectors Program promises utilities that future compute campuses will support grid reliability, with a first pilot in Effingham County, Georgia that could free up to 1,000 MW during emergencies. Read it as a response to local opposition, not altruism. Power and permission, not chips, are increasingly what limits the buildout.</div>
+      <div class="story-forward">→ <strong>If</strong> other hyperscalers copy the template, grid commitments become a standard price of siting a data center. Watch whether the Georgia pilot's terms are enforceable or just promises.</div>
+      <div class="story-sources">Sources: <a href="https://openai.com/index/grid-protectors-program">OpenAI</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program">The Verge</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic">Apple is reportedly pushing to turn Siri into a real agent</a></div>
+      <div class="story-why">Per Bloomberg's Mark Gurman, CEO John Ternus is pressing Craig Federighi to speed up an agentic Siri to compete with OpenAI and Meta. This is secondhand reporting about internal pressure, not a product. The signal is that Apple now sees agents, not chat, as the competitive threat on its own platform.</div>
+      <div class="story-forward">→ <strong>If</strong> Apple commits to an agentic Siri, the leverage question is app access: whoever controls actions inside iOS apps controls the consumer agent market. Nothing to act on until Apple shows something.</div>
+      <div class="story-sources">Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic">The Verge (via Bloomberg)</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Legal</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/">NYT and other outlets sue Brave over alleged scraping</a></div>
+        <div class="mention-desc">The suit alleges Brave scraped publisher content and resold it to customers including Anthropic and Perplexity. Allegations only. The notable move is targeting the data supplier rather than the AI labs.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Coding Agents</div>
+        <div class="mention-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones">Anthropic stops Claude Code from cloning existing video games</a></div>
+        <div class="mention-desc">A reported system prompt change after a wave of AI-made retro game ports. Small, but it shows labs policing IP risk through agent instructions rather than terms of service.</div>
+        <div class="mention-sources">Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones">The Verge</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practice</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Nov/9/details-summary/">Simon Willison: hide agent-written PR detail behind a summary</a></div>
+        <div class="mention-desc">Agent PR descriptions are accurate but so long reviewers skip them. His fix is a short human summary with the rest collapsed. A useful norm if a team reviews agent output.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Nov/9/details-summary/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Education</div>
+        <div class="mention-title"><a href="https://latent.space/p/cs146s/">Stanford's CS146S rebuilds coursework around coding agents</a></div>
+        <div class="mention-desc">Agents one-shot the old homework, so students now work on unfamiliar open-source repos with maintainers. A concrete look at what engineering skill means once code is cheap.</div>
+        <div class="mention-sources">Sources: <a href="https://latent.space/p/cs146s/">Latent Space</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://gradientflow.com/proposals-to-regulate-frontier-ai-labs/">Frontier AI regulation after the midterms</a></div>
+    <div class="to-watch-why">Ben Lorica laid out proposals that could advance if Democrats won a chamber or key governorships, aimed at how labs develop and release models. Election results are not yet in the corpus, so the outcome is not assessed here. Anthropic's RSI comments give regulators a ready talking point either way.</div>
+    <div class="to-watch-watchfor">Watch for: Whether any new legislative leadership names frontier model release rules as an early priority.</div>
+    <div class="to-watch-sources">Sources: <a href="https://gradientflow.com/proposals-to-regulate-frontier-ai-labs/">Gradient Flow</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Monday November 9, 2026</div>
+    
+  </div>
+</div>

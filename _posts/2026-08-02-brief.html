@@ -1,0 +1,151 @@
+---
+layout: report
+title: "AI Solves Old Math, GPT-5.6 Gets Cheaper, and the Open-Weights Debate Heats Up"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">AI Solves Old Math, GPT-5.6 Gets Cheaper, and the Open-Weights Debate Heats Up</div>
+    <div class="header-date">Sunday, August 2, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://openai.com/index/ten-advances-in-mathematics">OpenAI's Astra model cracks 10 long-stalled math and CS proofs</a></div>
+      <div class="story-why">OpenAI says an internal version of its next major model, Astra, produced verified solutions to ten previously unsolved problems in mathematics and theoretical computer science, with Lean 4 formalizations published openly. Simon Willison frames this alongside Anthropic's recent Claude-driven cryptography work as a potential 'Deep Blue moment' for formal mathematics — the point where AI becomes a routine collaborator in proof discovery rather than a novelty.</div>
+      <div class="story-forward">→ <strong>If</strong> the Lean 4 proofs hold up to independent verification, the competitive dynamic shifts fast: every frontier lab will need a formal-methods pipeline. Watch for Anthropic's response — they teased Claude-driven cryptography results weeks ago but haven't published equivalent formalizations. The bigger question is whether this accelerates the move from 'AI-assisted research' to 'AI-led research programs' at labs and universities.</div>
+      <div class="story-sources">Sources: <a href="https://openai.com/index/ten-advances-in-mathematics">OpenAI Blog</a> · <a href="https://simonwillison.net/2026/Aug/1/ten-advances-in-mathematics/">Simon Willison</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/ainews-gpt-56-price-cut-by-20-80">GPT-5.6 price cuts drop GPT-5.4-class intelligence 13x in four months</a></div>
+      <div class="story-why">OpenAI slashed GPT-5.6 pricing across the board: Luna fell 80% to $0.20/$1.20 per million tokens, Terra dropped 20%, and a new Sol Fast tier launched at $10/$60 for 2.5x throughput. The recursive angle is the real story — Sol apparently optimized its own CUDA serving kernels via Codex, meaning the model improved its own infrastructure economics. GPT-5.4-level capability now costs 13x less than it did in March.</div>
+      <div class="story-forward">→ This isn't just a price war — it's a <strong>self-improvement loop</strong> applied to operations. If Sol can rewrite its own serving stack, the cost curve accelerates faster than Moore's Law analogies suggest. Anthropic and Google will need to match or justify premium pricing with capability gaps. For builders: Luna at $0.20/M input tokens puts frontier-class inference into hobby-project territory. · 🔁 Developing story</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/ainews-gpt-56-price-cut-by-20-80">Latent Space</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://simonwillison.net/2026/Aug/2/open-letters/">Open letters on AI development pile up as the open-weights debate intensifies</a></div>
+      <div class="story-why">Simon Willison catalogues the latest wave of open letters: Microsoft's 'Open Weights and American AI Leadership' gathered 235 signers including NVIDIA, Amazon, Y Combinator, and The Linux Foundation, while counter-letters warn about safety risks from unrestricted model distribution. The debate comes as Anthropic's Claude Fable 5 faces a government suspension and Dario Amodei clarified he doesn't oppose open weights per se — he fears the China proliferation angle.</div>
+      <div class="story-forward">→ The letter count is noise; the <strong>signer list is signal</strong>. Microsoft, NVIDIA, and Amazon jointly endorsing open weights means lobbying infrastructure is forming around this position. If the Fable 5 suspension sticks, expect the open-weights coalition to use it as evidence that closed models create single-point-of-failure risks. The real policy fight is in the next 6 months of congressional hearings. · 🔁 Developing story</div>
+      <div class="story-sources">Sources: <a href="https://simonwillison.net/2026/Aug/2/open-letters/">Simon Willison</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/08/01/judge-denies-xais-request-to-block-minnesota-ban-on-nudify-apps/">Federal judge lets Minnesota's ban on AI 'nudify' apps take effect, denying xAI's challenge</a></div>
+      <div class="story-why">A federal judge denied xAI's request for a temporary restraining order against Minnesota's law banning apps that generate non-consensual sexualized images. The court found xAI's delayed filing undermined its claim of irreparable harm. The law takes effect while litigation continues — making Minnesota the first state with an enforceable AI-specific content generation ban.</div>
+      <div class="story-forward">→ This is the <strong>first judicial test</strong> of state-level AI content regulation, and the platform lost. Other states with similar bills in committee — California, New York, Illinois — now have a federal court signal that these laws can survive initial legal challenges. Watch whether xAI appeals or lets this become settled law, and whether Grok's image generation features get quietly geo-fenced.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/08/01/judge-denies-xais-request-to-block-minnesota-ban-on-nudify-apps/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practitioner</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Aug/1/greg-brockman/">The AI-colleague problem: Greg Brockman says ChatGPT-in-Slack annoys coworkers</a></div>
+        <div class="mention-desc">OpenAI's Greg Brockman admits employees routinely connect ChatGPT to Slack, but colleagues dislike being contacted by someone else's AI asking for help. A revealing admission about the gap between AI-productivity demos and actual workplace dynamics.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Aug/1/greg-brockman/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Tool Release</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Aug/1/datasette-apps/">datasette-apps 0.2a0 adds invisible smoke-testing for agent-built apps</a></div>
+        <div class="mention-desc">New Datasette Agent tooling lets AI-built apps be automatically smoke-tested via invisible iframes. A small release that points at a bigger question: how do we QA software that was written by an agent?</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Aug/1/datasette-apps/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Insight</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/08/01/sam-altman-is-still-making-the-case-for-parenting-via-chatgpt/">Sam Altman's parenting-via-ChatGPT pitch draws sharp backlash</a></div>
+        <div class="mention-desc">Altman promoted a use case where parents generate personalized podcasts for kids using calendar data. Alex Hirsch and others argued parents should just talk to their children — the reaction reflects growing fatigue with AI-for-everything framing.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/08/01/sam-altman-is-still-making-the-case-for-parenting-via-chatgpt/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Roundup</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Aug/2/july-newsletter/">Simon Willison's July 2026 newsletter covers the month's biggest moves</a></div>
+        <div class="mention-desc">The sponsors-only monthly roundup covers the OpenAI/HuggingFace accidental cyberattack, GPT-5.6 Sol/Terra/Luna, Claude Opus 5, Kimi K3, DeepSeek-V4-Flash, and MCP developments — a useful single-page recap of July's AI landscape.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Aug/2/july-newsletter/">Simon Willison</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://www.marktechpost.com/2026/07/29/prompt-engineering-vs-loop-engineering-vs-graph-engineering/">Prompt engineering → loop engineering → graph engineering: the abstraction layers are forming</a></div>
+    <div class="to-watch-why">An emerging framework distinguishes three layers of AI system design: crafting single prompts, designing iterative agent loops, and orchestrating multi-agent graphs. As production agent deployments grow, this taxonomy is becoming the way teams talk about system architecture.</div>
+    <div class="to-watch-watchfor">Watch for: Watch for: Whether major frameworks (LangChain, CrewAI, AutoGen) adopt this terminology in their docs and marketing — that's when it becomes the industry's shared vocabulary.</div>
+    <div class="to-watch-sources">Sources: <a href="https://www.marktechpost.com/2026/07/29/prompt-engineering-vs-loop-engineering-vs-graph-engineering/">MarkTechPost</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Sunday August 2, 2026</div>
+    
+  </div>
+</div>

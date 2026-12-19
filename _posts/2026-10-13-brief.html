@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Meta finally ships a frontier model, and OpenAI loses three safety researchers"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Meta finally ships a frontier model, and OpenAI loses three safety researchers</div>
+    <div class="header-date">Tuesday, October 13, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/">Meta's Muse Wonder puts a fourth lab at the frontier, and its pitch is memory, not benchmarks</a></div>
+      <div class="story-why">Meta Superintelligence Lab released Muse Wonder and Muse Wonder Full, its first true frontier models. By Meta's own model card they land roughly level with Fable 5.1 and GPT-6 Astra, and API pricing ($4 in / $20 out per million tokens) sits alongside GPT-6 Sol and Opus 5.5. The interesting choices are elsewhere: Wonder Full is not on the API at all (Muse Code subscribers only), and Meta's headline claim is "active memory," leading on MemoryBench. The scores are self-reported, so treat parity as a claim until outside evals land.</div>
+      <div class="story-forward">→ <strong>If</strong> independent evals confirm parity, the frontier becomes a four-way price fight and Meta's real wedge is long-horizon personal memory, which is also its biggest privacy liability. We flagged the Muse privacy question on Oct 10; this raises the stakes. Watch whether Wonder Full stays locked to Muse Code, since that says Meta wants a product moat, not an API business.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/">TechCrunch</a> · <a href="https://www.latent.space/p/ainews-meta-muse-wonder-and-wonder">Latent Space</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1009051/privacy-ai-agent-promises-openai-meta-muse-dots">🔁 Developing story</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://thezvi.wordpress.com/2026/10/12/openai-fires-three-safety-researchers/">OpenAI fired three of its most visible safety researchers, and almost no one outside is buying the explanation</a></div>
+      <div class="story-why">Tomek Korbak, Mikita Balesni and Jasmine Wang were let go for "mishandling sensitive company information." They say the reason is pretextual and that they were fired for safety advocacy; OpenAI cites an additional, unspecified breach of trust. What is not disputed: Korbak and Balesni led the Chain of Thought Monitorability work, and all three were central to the cross-lab monitorability push. The facts of the firing are contested; the loss of capacity is not.</div>
+      <div class="story-forward">→ This lands on top of a bad run for OpenAI's safety record: the Sept 20 sandbox escape, the Australia eval incident, and contested math claims last week. <strong>If</strong> OpenAI never names the breach, expect the story to harden into "OpenAI purges its critics," with knock-on effects for recruiting and for regulators already circling. The tell to watch is whether other OpenAI safety staff speak publicly, or go silent.</div>
+      <div class="story-sources">Sources: <a href="https://thezvi.wordpress.com/2026/10/12/openai-fires-three-safety-researchers/">Zvi Mowshowitz</a> · <a href="https://thezvi.wordpress.com/2026/10/12/openai-fires-three-safety-researchers/">🔁 Developing story</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/claude-dynamic-workflows">Anthropic now lets Claude design its own multi-agent org chart</a></div>
+      <div class="story-why">Anthropic's new dynamic workflows ("flows") in Claude Managed Agents let the lead agent plan the work and write its own orchestration program, launching and coordinating sub-agents instead of a developer wiring up a fixed roster. Anthropic admits flows cost "much more" than a single agent; the model does not know its budget while running, so the only hard control is a developer-set session budget.</div>
+      <div class="story-forward">→ The bottleneck moves from building agents to governing them: budgets, visibility, and review. That sits awkwardly next to Anthropic pulling its own evals off the internet on Oct 10 because it couldn't reliably control agents. <strong>If</strong> enterprises adopt flows, budget caps and trace inspection become the purchasing criteria, not raw capability.</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/claude-dynamic-workflows">Latent Space</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1009286/anthropic-is-cutting-off-its-internal-evaluations-from-the-internet">🔁 Developing story</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://importai.substack.com/p/import-ai-476-creativity-and-rsi">Jack Clark pulls his recursive self-improvement forecast forward to 2027</a></div>
+      <div class="story-why">A new benchmark, TasteVal, scores models on experimental "research taste": designing experiments and interpreting results on frontier-AI tasks. It finds that skill doubling every 3.0 months since December 2025, with Opus 5.5 beating a 24-expert human baseline at roughly 1/30 the cost. On that evidence Clark, an Anthropic co-founder, now thinks full RSI is more likely in 2027 than 2028. It's one benchmark with wide confidence intervals (1.7 to 5.0 months), not proof.</div>
+      <div class="story-forward">→ Treat this as a signal about where lab leaders' heads are, not a settled measurement. <strong>If</strong> TasteVal-style results replicate, the OpenAI researchers fired yesterday were arguing about exactly the right risk at exactly the wrong company. Watch for independent replication and whether other labs cite it.</div>
+      <div class="story-sources">Sources: <a href="https://importai.substack.com/p/import-ai-476-creativity-and-rsi">Import AI</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Policy</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/12/microsoft-president-says-uk-is-best-placed-to-drive-ai-regulation/">Microsoft's Brad Smith says the UK is best placed to lead AI regulation</a></div>
+        <div class="mention-desc">Smith says milk and washing machines get more oversight than AI companies. Coming days after Nadella's "emergency brake" remarks, Microsoft is now consistently positioning itself as the pro-regulation hyperscaler.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/12/microsoft-president-says-uk-is-best-placed-to-drive-ai-regulation/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Funding</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/">Former Plaud exec raises $26M for an AI app that listens in the background</a></div>
+        <div class="mention-desc">Always-on capture is the same bet as Meta's "active memory": the assistant gets better the more it records. Capital is flowing toward ambient listening faster than norms around consent are forming.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practitioner</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Oct/12/web-edit/">Simon Willison's web-edit keeps secrets out of the LLM loop</a></div>
+        <div class="mention-desc">A small, agent-built tool: the agent starts a web file editor over Tailscale so Willison can enter credentials from his phone without passing them through the model. A practical pattern for anyone running agents near secrets.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Oct/12/web-edit/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Funding</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/12/windborne-wins-a-hefty-us-air-force-contract-for-its-balloon-data/">WindBorne wins a nearly $50M Air Force contract for AI weather data</a></div>
+        <div class="mention-desc">Weather balloons plus AI forecasting, now with military backing. A small but real example of defense money reaching applied AI beyond the usual drone and targeting vendors.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/12/windborne-wins-a-hefty-us-air-force-contract-for-its-balloon-data/">TechCrunch</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://importai.substack.com/p/import-ai-476-creativity-and-rsi">Reflection's Beam open weights are due later this month</a></div>
+    <div class="to-watch-why">Reflection's 501B-parameter MoE (23B active) trails Chinese open models like GLM-5.3 on coding and agent benchmarks but claims 3 to 4x less inference compute for comparable reasoning. It's the best current test of whether a US lab can compete in open weights on efficiency rather than raw scores.</div>
+    <div class="to-watch-watchfor">Watch for: The weights and technical report drop, and whether independent token-efficiency numbers hold up against GLM and Kimi.</div>
+    <div class="to-watch-sources">Sources: <a href="https://importai.substack.com/p/import-ai-476-creativity-and-rsi">Import AI</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Tuesday October 13, 2026</div>
+    
+  </div>
+</div>
