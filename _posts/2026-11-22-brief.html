@@ -1,0 +1,151 @@
+---
+layout: report
+title: "The Frontier Comes to Your Laptop"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">The Frontier Comes to Your Laptop</div>
+    <div class="header-date">Sunday, November 22, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://venturebeat.com/technology/thinking-machines-wows-with-inkling-2-mini-looped-transformer-model-that-runs-locally-on-laptops">Thinking Machines ships Inkling 2 Mini, an open-weights agentic coder that runs offline on a 32GB Mac</a></div>
+      <div class="story-why">Mira Murati's lab released a 26.4B-parameter, Apache 2.0 model with a roughly 20GB footprint that loops its middle 12 layers three times per token instead of adding weights. Per the model card and Artificial Analysis figures reported by VentureBeat, it ties Alibaba's Qwen3.8-27B on aggregate intelligence while running about 4x faster and 6x cheaper per task, and posts 79.2% on SWE-bench Verified. The company's own caveats are real: weaker factual recall, multi-turn chat and constraint-following than Qwen. The meaningful change is that a U.S. lab now has a credible, permissively licensed local coding agent, a slot Chinese open models have owned.</div>
+      <div class="story-forward">→ <strong>If</strong> independent evals (not the launch table) confirm the SWE numbers within a few points over the next two weeks, expect Ollama/EXO-style local agent setups to become a default option for privacy-bound enterprise coding, and pressure on Alibaba and Meta to answer with looped or compute-reuse designs. The underrated part is the monitorability work with Goodfire and NDIF: more reasoning happening inside the loop, rather than in visible chain of thought, is exactly what oversight researchers worry about. Watch whether that companion research checkpoint gets independent scrutiny.</div>
+      <div class="story-sources">Sources: <a href="https://venturebeat.com/technology/thinking-machines-wows-with-inkling-2-mini-looped-transformer-model-that-runs-locally-on-laptops">VentureBeat</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://thezvi.wordpress.com/2026/11/21/gpt-6-2-astra-and-sol-the-system-card/">GPT-6.2 Astra and Sol get their system-card read</a></div>
+      <div class="story-why">Zvi Mowshowitz published a full read of the system card for OpenAI's November 17 GPT-6.2 Astra and Sol release. Our stored copy holds only the opening, so we are not reporting his specific findings. What matters is the sequence: launch coverage called Astra better and 20% to 600% cheaper with mixed reviews, and the safety disclosure is now the part getting scrutiny.</div>
+      <div class="story-forward">→ We first flagged this release on November 18 as a price cut on long agent sessions. <strong>If</strong> the system-card critique surfaces a material eval gap or a lowered threshold, it becomes the second Astra-line safety story after September's Astra 6.1 pull, and that history will color how enterprises read OpenAI's cadence. <strong>If</strong> not, Sol as the cheap workhorse is the real story and nothing here needs your attention.</div>
+      <div class="story-sources">Sources: <a href="https://thezvi.wordpress.com/2026/11/21/gpt-6-2-astra-and-sol-the-system-card/">Zvi Mowshowitz</a> · <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol">OpenAI</a> · <a href="https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/">Latent Space</a> · 🔁 Developing story</div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure">Three days public, the question is already whether Anthropic can keep safety first</a></div>
+      <div class="story-why">The Verge's weekend episode asks the obvious post-IPO question: whether public shareholders will tolerate a lab that slows itself down. It is commentary with no new financial detail. The underlying facts are last week's: an $83 listing that closed day one at $97.17 and roughly $2B realized by the seven founders.</div>
+      <div class="story-forward">→ We flagged the above-range pricing on November 19. The first real test is not a podcast but the first quarterly report and guidance. <strong>If</strong> Anthropic delays a model or tightens a policy and the stock takes a visible hit, the safety-first brand meets its market price. Until then this is framing, not news.</div>
+      <div class="story-sources">Sources: <a href="https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure">The Verge</a> · <a href="https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/">Latent Space</a> · <a href="https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/">TechCrunch</a> · 🔁 Developing story</div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/">Signal restricts mobile screenshots, calling AI surveillance an existential threat</a></div>
+      <div class="story-why">Signal is limiting screenshots in its Android and iOS apps and framing AI-driven surveillance as the reason. The stored report does not spell out the threat model, but the most likely target is on-device assistants and agents that read the screen. This is a privacy-first app treating the OS-level AI layer as an adversary, not a feature.</div>
+      <div class="story-forward">→ <strong>If</strong> other secure messengers or banking apps follow with screen-capture blocks or agent opt-outs, the screen-reading agent pattern (Apple's rumored Mac agent, Meta Muse, Claude computer use) runs into an app-by-app permission wall. Pairs with Friday's canary-leak research: the industry is losing the argument that user data stays put.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practitioner</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Nov/21/muru/">Muru: the mod_wsgi author builds a Rust Python app server with AI, in public</a></div>
+        <div class="mention-desc">Graham Dumpleton has kept a detailed three-week development log of an AI-assisted ASGI/WSGI server. Worth it as a worked example of serious AI-assisted systems work, not as a product yet.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Nov/21/muru/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Infrastructure</div>
+        <div class="mention-title"><a href="https://venturebeat.com/orchestration/even-the-fastest-ai-clusters-can-be-held-back-by-their-release-pipelines">Release pipelines, not compute, can bottleneck AI clusters</a></div>
+        <div class="mention-desc">An operator account of a zone-by-zone firmware rollout that halted itself on unclean reboots. Sound practice, routine news.</div>
+        <div class="mention-sources">Sources: <a href="https://venturebeat.com/orchestration/even-the-fastest-ai-clusters-can-be-held-back-by-their-release-pipelines">VentureBeat</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Media</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/">An actor licenses an AI version of his face to a microdrama startup</a></div>
+        <div class="mention-desc">Likeness licensing, already common in China, edges into U.S. entertainment. One deal, not a trend yet.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Roundup</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/">The AI agents that live in your text messages</a></div>
+        <div class="mention-desc">A roundup of SMS and iMessage agents for families, travel and work. Safe to skip; useful only as a market map.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/">TechCrunch</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/">Daniel Ek backs an AI researcher's fusion startup, Europa Fusion</a></div>
+    <div class="to-watch-why">Power is becoming the AI bottleneck that capital chases, and Friday's Trump threat to tax offshore data centers raises the stakes on domestic energy. Funding size and technical details are not yet public in our copy.</div>
+    <div class="to-watch-watchfor">Watch for: a disclosed round size or a power-purchase agreement with an AI lab or hyperscaler.</div>
+    <div class="to-watch-sources">Sources: <a href="https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/">TechCrunch</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Sunday November 22, 2026</div>
+    
+  </div>
+</div>
