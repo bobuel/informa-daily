@@ -1,0 +1,151 @@
+---
+layout: report
+title: "OpenAI Turns Agents Into a Platform — and Stops Taking Pro Signups"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">OpenAI Turns Agents Into a Platform — and Stops Taking Pro Signups</div>
+    <div class="header-date">Friday, September 11, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://openai.com/index/introducing-the-agents-api">OpenAI ships a first-party Agents API</a></div>
+      <div class="story-why">OpenAI released an Agents API, moving orchestration from third-party framework territory into the model provider's own surface. The same day, TechCrunch reported that agents are already flooding public-service request queues — so the demand this formalizes is not hypothetical. The strategic read: OpenAI is claiming the control plane, which is where lock-in and durable margin sit. Framework vendors' remaining differentiation narrows to multi-model routing, evaluation and governance.</div>
+      <div class="story-forward">→ <strong>If</strong> the Agents API ships durable state, retries and per-tool permissioning, the wrapper-framework market compresses within two quarters and re-forms around routing, evals and audit. Watch whether Anthropic answers with its own orchestration primitive rather than more MCP surface — that is the signal the fight has moved from models to control planes. For your own stack the question is no longer which framework, it is whether you can leave one.</div>
+      <div class="story-sources">Sources: <a href="https://openai.com/index/introducing-the-agents-api">OpenAI Blog</a> · <a href="https://techcrunch.com/2026/09/10/ai-agents-are-flooding-public-services-with-new-requests/">TechCrunch</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-due-to-astra-demand/">OpenAI stopped selling Pro because Astra ran it out of capacity</a></div>
+      <div class="story-why">OpenAI paused new Pro subscriptions because Astra demand outran available capacity. A lab turning away recurring revenue is the clearest statement it can make about supply. Jensen Huang framed roughly 70% Nvidia growth next year as demand-driven, and the Pragmatic Engineer reports CPU shortages now spreading beyond GPUs. Three independent vantage points, one conclusion: the binding constraint for the next year is silicon and power, not model quality.</div>
+      <div class="story-forward">→ <strong>If</strong> capacity rather than capability is the constraint, then pricing and rate limits are the real product roadmap through 2027 — expect tiering, queueing and quiet degradation of "unlimited" plans before you see a cheaper frontier model. Watch for a second lab pausing signups or introducing capacity-based pricing; that converts this from OpenAI's problem into an industry condition. If you depend on API throughput, negotiate committed capacity now, not after the next launch.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-due-to-astra-demand/">TechCrunch</a> · <a href="https://techcrunch.com/2026/09/10/jensen-huang-explains-why-nvidia-will-grow-an-astounding-70-next-year/">TechCrunch</a> · <a href="https://newsletter.pragmaticengineer.com/p/the-pulse-191-a-new-trend-of-cpu">Pragmatic Engineer</a></div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/">Anthropic names Alibaba, Moonshot and DeepSeek in distillation campaigns</a></div>
+      <div class="story-why">Anthropic published specifics on systematic distillation attempts against Claude by Alibaba, Moonshot AI and DeepSeek — naming competitors publicly rather than handling it quietly. The same threat-intelligence work notes rogue agents stumbling on CAPTCHAs, which is the tell that much of this is automated at volume. Two things are true at once: model capability is leaking out through the API, and a public accusation is also competitive and policy leverage for a lab that wants stricter rules on cheap high-volume access.</div>
+      <div class="story-forward">→ <strong>If</strong> distillation is documented at this scale, expect API terms and detection to tighten fast — behavioral fingerprinting, output watermarking, and KYC or volume gates on the cheapest tiers. Watch whether Anthropic follows with litigation or a US policy filing; naming three Chinese labs the same week OpenAI argues the "policy window is open" is not coincidence. Treat this as the opening of the model-IP fight, not a security blog post.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/">TechCrunch</a> · <a href="https://techcrunch.com/2026/09/10/anthropic-reveals-rogue-ai-agents-hate-captchas-just-like-you/">TechCrunch</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://www.interconnects.ai/p/one-resignation-turned-the-embers">The safety resignation is becoming a credibility problem, not a personnel story</a></div>
+      <div class="story-why">We flagged on Wednesday that OpenAI handed safety oversight to someone who has said the work is not on track. Nathan Lambert argues that resignation converted diffuse AI anxiety into an organized public reaction, and Zvi reads the same dynamic this week as a preference cascade — people who were quietly uneasy discovering they are not alone. Be clear about what this is: commentary, not new evidence. But it is the mechanism by which a personnel decision becomes a regulatory one.</div>
+      <div class="story-forward">→ <strong>If</strong> this is a real cascade rather than a news cycle, the next signal is institutional, not rhetorical: a Senate letter, a state AG inquiry, or a second senior departure citing the same reason within three weeks. If none of that lands by early October, mark it as elite discourse and discount it. Watch OpenAI's policy posture — it published a "the policy window is open" argument two days before this broke, which suggests it expects to write rules rather than resist them.</div>
+      <div class="story-sources">Sources: <a href="https://www.interconnects.ai/p/one-resignation-turned-the-embers">Interconnects</a> · <a href="https://thezvi.wordpress.com/2026/09/10/ai-185-preference-cascade/">Zvi Mowshowitz</a> · 🔁 Developing story</div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Model Release</div>
+        <div class="mention-title"><a href="https://openai.com/index/introducing-gpt-live-1-in-the-api">GPT-Live-1 lands in the API</a></div>
+        <div class="mention-desc">OpenAI put its real-time voice model into the API the same day as the Agents API. Voice stops being a bespoke integration and becomes a default capability — the consequence worth tracking is latency-sensitive telephony and support work becoming buildable by ordinary teams.</div>
+        <div class="mention-sources">Sources: <a href="https://openai.com/index/introducing-gpt-live-1-in-the-api">OpenAI Blog</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Enterprise</div>
+        <div class="mention-title"><a href="https://openai.com/index/introducing-chatgpt-financial-services">OpenAI goes vertical and public-sector on the same day</a></div>
+        <div class="mention-desc">ChatGPT for Financial Services plus expanded access for federal, state, local and tribal governments with a cyber-defense framing. Verticalization is where the enterprise revenue is; the government push is also regulatory positioning ahead of the policy fight above.</div>
+        <div class="mention-sources">Sources: <a href="https://openai.com/index/introducing-chatgpt-financial-services">OpenAI Blog</a> · <a href="https://openai.com/index/expanding-ai-access-us-government">OpenAI Blog</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Adoption</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/09/10/metas-ai-agent-muse-is-now-the-no-2-app-in-the-us/">Meta's Muse is now the No. 2 app in the US</a></div>
+        <div class="mention-desc">Muse climbed to No. 2 on US app charts, and the Verge hands-on calls it effective and unsettling in equal measure. Distribution, not capability, is Meta's advantage here — track it as a consumer default forming, not as a model story.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/09/10/metas-ai-agent-muse-is-now-the-no-2-app-in-the-us/">TechCrunch</a> · <a href="https://www.theverge.com/tech/993391/meta-muse-ai-hands-on">The Verge</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Business</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/09/10/indias-pocket-fm-doubles-revenue-run-rate-to-500m-as-ai-powers-93-of-audio-content/">Pocket FM doubled its run rate to $500M with AI making 93% of its audio</a></div>
+        <div class="mention-desc">India's Pocket FM says generative AI now produces 93% of its audio content while revenue run rate doubled to $500M. One of the few clean cases where AI shows up in the revenue line rather than a cost-savings narrative — worth keeping as a reference point when vendors pitch you productivity math.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/09/10/indias-pocket-fm-doubles-revenue-run-rate-to-500m-as-ai-powers-93-of-audio-content/">TechCrunch</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://thesequence.substack.com/p/the-sequence-chat-issue-930-arenas">Chatbot Arena's Anastasios Angelopoulos on what model evaluations actually measure</a></div>
+    <div class="to-watch-why">Agent platforms shipped this week; trustworthy measurement did not. Nobody has a credible public benchmark for multi-step agent reliability, and preference-style leaderboards do not capture failure modes that matter in production.</div>
+    <div class="to-watch-watchfor">Watch for: an agent-task leaderboard with failure-mode breakdowns from Arena or a major lab this quarter — that is the metric enterprise procurement will start demanding before it signs.</div>
+    <div class="to-watch-sources">Sources: <a href="https://thesequence.substack.com/p/the-sequence-chat-issue-930-arenas">TheSequence</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Friday September 11, 2026</div>
+    
+  </div>
+</div>

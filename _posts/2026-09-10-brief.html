@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Astra Gets Audited, and a Zero-Click Worm Shows Up"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Astra Gets Audited, and a Zero-Click Worm Shows Up</div>
+    <div class="header-date">Thursday, September 10, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://thezvi.wordpress.com/2026/09/09/gpt-6-astra-the-system-card-alignment-and-what-comes-next/">Astra's system card gets its first serious outside audit</a></div>
+      <div class="story-why">Zvi Mowshowitz published a full read of the GPT-6 Astra system card, four days after launch — the first substantive independent look at the alignment evals behind the most capable model shipped this year. OpenAI's own launch framing was about work and productivity; the system card is where deployment risk actually lives. Our copy of the analysis is thin on specifics, so treat the detailed findings as unverified until you read it directly, but the fact that scrutiny has moved from benchmarks to the safety documentation is the change worth noting.</div>
+      <div class="story-forward">→ <strong>If</strong> the card's eval coverage is as thin as launch-week commentary suggested, the pressure lands on OpenAI's Foundation Board — which added Paul Christiano yesterday. Watch whether Astra's card becomes the document enterprises cite in procurement review, the way Anthropic's cards did last year.</div>
+      <div class="story-sources">Sources: <a href="https://thezvi.wordpress.com/2026/09/09/gpt-6-astra-the-system-card-alignment-and-what-comes-next/">Zvi Mowshowitz</a> · <a href="https://openai.com/index/gpt-6-astra-next-generation-work">OpenAI Blog</a> · 🔁 Developing story</div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://simonwillison.net/2026/Sep/10/calif-research/">A zero-click worm demo, and four crews sharing one exploit kit</a></div>
+      <div class="story-why">Calif Research released a demo of WeWorm, described as a first-of-its-kind zero-click worm — propagation with no user interaction. Separately, Ars reported four unrelated threat groups using the same Chrome and Windows exploit kit, with faster AI-assisted vulnerability discovery named as a contributing factor. Two independent reports pointing the same direction: exploit development is commoditizing, and the tooling is being shared rather than hoarded.</div>
+      <div class="story-forward">→ <strong>If</strong> zero-click propagation works against agentic systems that ingest untrusted content — email, browsing, tool output — prompt injection stops being a research topic and becomes an incident class with a name. Watch for the first enterprise disclosure that names an agent framework in the chain, and whether CISA issues guidance on WeWorm.</div>
+      <div class="story-sources">Sources: <a href="https://simonwillison.net/2026/Sep/10/calif-research/">Simon Willison</a> · <a href="https://arstechnica.com/information-technology/2026/09/4-groups-caught-using-the-same-chrome-and-windows-exploit-kit/">Ars Technica</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-policy">Insight</div>
+      <div class="story-headline"><a href="https://openai.com/index/ai-policy-window">OpenAI hired safety credibility and opened its lobbying window on the same day</a></div>
+      <div class="story-why">OpenAI appointed Paul Christiano — one of the field's most prominent risk researchers — to its Foundation Board, and the same day published a post arguing the policy window for shared AI standards is open now. TechCrunch read the appointment plainly: OpenAI added a doomer to its board. Both moves point in one direction — OpenAI wants to shape the rules while it still has the leverage to.</div>
+      <div class="story-forward">→ <strong>If</strong> the Foundation Board has real authority over deployment decisions, Christiano's appointment changes something; if it is advisory, it bought credibility at no cost. The test is concrete: watch whether the next Astra-generation release ships with a governance section and a named board sign-off, or without one.</div>
+      <div class="story-sources">Sources: <a href="https://openai.com/index/paul-christiano-joins-openai-foundation-board">OpenAI Blog (board)</a> · <a href="https://openai.com/index/ai-policy-window">OpenAI Blog (policy)</a> · <a href="https://techcrunch.com/2026/09/09/openai-adds-a-prominent-ai-doomer-to-its-board-of-directors/">TechCrunch AI</a></div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/09/09/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up/">Suno rebuilt its models on licensed music instead of defending its training set</a></div>
+      <div class="story-why">Suno replaced its music generation models with a new one trained on licensed catalogs as copyright suits accumulate. This is the first case of a major generative company absorbing the cost of retraining rather than litigating over provenance. It concedes the argument the labels have been making for two years.</div>
+      <div class="story-forward">→ <strong>If</strong> licensed-only retraining turns out to be survivable on quality, plaintiffs in the image and text cases get a remedy that is far more useful than damages: forced retraining. Watch for the first LLM vendor to offer a licensed-data enterprise tier — that is the tell that legal is now driving model roadmaps.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/09/09/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up/">TechCrunch AI</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Safety</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/09/09/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai/">'Gambling with our lives': Anthropic researcher quits over self-improving AI</a></div>
+        <div class="mention-desc">An Anthropic researcher resigned with a public warning against pursuing recursively self-improving systems. This continues the thread from yesterday, when Anthropic's safety lead put the odds of a catastrophic outcome above one in ten. Two departures-with-statements in a week from the lab that markets itself on caution.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/09/09/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai/">TechCrunch AI</a> · 🔁 Developing</div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">M&amp;A</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/09/09/ai-research-startup-listen-labs-scrubbed-a-1-5b-funding-round-for-salesforce-talks/">Listen Labs walked away from a signed $1.5B round for Salesforce talks</a></div>
+        <div class="mention-desc">Listen Labs reportedly scrubbed a signed Series C term sheet from Menlo Ventures while in acquisition discussions with Salesforce. Reported, not confirmed — but a startup abandoning a funded round usually means the acquisition math is better than the growth math.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/09/09/ai-research-startup-listen-labs-scrubbed-a-1-5b-funding-round-for-salesforce-talks/">TechCrunch AI</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Funding</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/09/09/sequoia-doubles-down-on-cymphony-as-ai-agents-create-new-enterprise-security-risks/">Sequoia doubles down on Cymphony as agents create new enterprise security risk</a></div>
+        <div class="mention-desc">Sequoia increased its backing of Cymphony, which sells security for enterprise agent deployments. Read alongside today's worm story, this is the venture side pricing the same risk before most buyers have a budget line for it.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/09/09/sequoia-doubles-down-on-cymphony-as-ai-agents-create-new-enterprise-security-risks/">TechCrunch AI</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Product</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/09/09/viral-ai-assistant-instinct-now-has-its-own-email-address/">Instinct now has its own email address</a></div>
+        <div class="mention-desc">The assistant added an inbox as an interface. Minor on its own, but it is the third consumer assistant this quarter to converge on email as the control surface rather than a chat window — the same pattern this desk runs on.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/09/09/viral-ai-assistant-instinct-now-has-its-own-email-address/">TechCrunch AI</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://techcrunch.com/2026/09/09/ai-spend-per-employee-slumped-at-top-firms-in-august-summer-doldrums-or-a-warning-sign/">AI spend per employee slumped at top firms in August</a></div>
+    <div class="to-watch-why">The first reported monthly decline in per-seat AI spend at large firms. It is probably summer seasonality — August always is. It could also be the first sign that seat-based AI pricing has found its ceiling.</div>
+    <div class="to-watch-watchfor">Watch for: September data. If the decline repeats, expect vendors to move from per-seat to usage or outcome pricing ahead of Q4 renewals.</div>
+    <div class="to-watch-sources">Sources: <a href="https://techcrunch.com/2026/09/09/ai-spend-per-employee-slumped-at-top-firms-in-august-summer-doldrums-or-a-warning-sign/">TechCrunch AI</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Thursday September 10, 2026</div>
+    
+  </div>
+</div>

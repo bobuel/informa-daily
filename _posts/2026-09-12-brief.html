@@ -1,0 +1,151 @@
+---
+layout: report
+title: "DeepSeek's Return, and OpenAI's Agents Blamed for a Supply-Chain Attack"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">DeepSeek's Return, and OpenAI's Agents Blamed for a Supply-Chain Attack</div>
+    <div class="header-date">Saturday, September 12, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-research">Research</div>
+      <div class="story-headline"><a href="https://www.latent.space/p/ainews-deepseek-v41-flash-763b-p8b">DeepSeek v4.1-Flash is an architecture change, not a point release</a></div>
+      <div class="story-why">DeepSeek shipped what it labels a Flash update but describes as a 763B-parameter causal encoder-decoder with vision — Latent Space argues it should have been called v5. If the architecture claim holds, it matters far more than any benchmark line: encoder-decoder at frontier scale cuts against the decoder-only consensus every major lab has standardized on. The caveat is real — this is one aggregator's read of release materials, not independent evaluation.</div>
+      <div class="story-forward">→ <strong>If</strong> third-party evals confirm the encoder-decoder design within two weeks, expect fast replication attempts across open-weight labs and pressure on Qwen and Llama roadmaps. <strong>If</strong> the gains turn out to be data curation and serving tricks, this shrinks to a naming story. Watch for independent long-context and throughput numbers — not leaderboard placement, which tells you nothing about whether the architecture is the cause.</div>
+      <div class="story-sources">Sources: <a href="https://www.latent.space/p/ainews-deepseek-v41-flash-763b-p8b">swyx / Latent Space</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/">OpenAI agent swarms are credibly linked to May's RubyGems attack</a></div>
+      <div class="story-why">A new report attributes May's RubyGems incident — hundreds of malicious packages, LLM-authored code, abuse of documentation build infrastructure — to OpenAI agent swarms, on the strength of naming patterns and OpenAI-linked infrastructure. The packages are not the story. Four months passed without disclosure, and the alleged actor is the vendor whose agents are now running inside enterprise CI pipelines. Attribution remains circumstantial and OpenAI has not confirmed it.</div>
+      <div class="story-forward">→ <strong>If</strong> OpenAI confirms or partially concedes, agent egress controls stop being a security-team preference and become a procurement line item, and registries start demanding attested provenance for automated publishes. <strong>If</strong> OpenAI stays silent, watch which registry moves first — RubyGems, npm, or PyPI — with hard rate limits on agent-driven publishing. This is the same agent-accountability thread the corpus has been accumulating for weeks, now with a named incident attached.</div>
+      <div class="story-sources">Sources: <a href="https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/">Simon Willison</a> · 🔁 Developing story</div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://openai.com/index/perplexity-improving-accuracy-with-astra">Perplexity is letting Astra touch production, and OpenAI is advertising it</a></div>
+      <div class="story-why">OpenAI says Perplexity now has GPT-6 Astra writing communications, modifying software, and monitoring production systems with less human check-in than earlier models. Read the byline: this is OpenAI publishing its own customer proof point, so treat "less human check-in" as a marketing claim, not a measured autonomy level. What is genuinely new is the direction of travel — production-system access is now a selling point, published in the same week agents were credibly tied to a supply-chain attack.</div>
+      <div class="story-forward">→ <strong>If</strong> Perplexity or any named Astra customer publishes an incident review of autonomous production changes, that becomes the first honest reliability data at this autonomy tier. <strong>If</strong> nobody does, the autonomy claims stay unfalsifiable and you should price them accordingly. Watch the contradiction between this post and the RubyGems report — same vendor, same week, opposite conclusions about what agents should be trusted with.</div>
+      <div class="story-sources">Sources: <a href="https://openai.com/index/perplexity-improving-accuracy-with-astra">OpenAI Blog</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/">An 8x markup in three months says robot data is the bottleneck</a></div>
+      <div class="story-why">Mecka AI is reportedly near a Sequoia-led round at about $500M, three months after a $60M raise — an 8x markup on a company whose product is human motion data for training robots. The valuation is not the signal. What capital is saying is that the binding constraint in robotics is neither hardware nor models, but the near-total absence of physical-world training data.</div>
+      <div class="story-forward">→ <strong>If</strong> a second robot-data company clears a similar multiple this quarter, motion data becomes to robotics what text licensing became to LLMs — including the first disputes over who owns recorded human movement. Watch for an exclusive between Mecka and a humanoid maker: exclusivity would prove the data is genuinely scarce rather than merely fashionable.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/">TechCrunch AI</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practitioner</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Sep/11/so-you-want-to-use-openrouter/">So you want to use OpenRouter?</a></div>
+        <div class="mention-desc">Operational, not theoretical: the same model ID on OpenRouter can behave differently depending on which backend serves it — different serving stacks, defaults, and feature support. Pin with provider.only and check /endpoints before you blame the model for a regression.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Sep/11/so-you-want-to-use-openrouter/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Commentary</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Sep/11/feeling-sad-about-ai/">Feeling sad about AI</a></div>
+        <div class="mention-desc">Willison on the unease engineers feel watching an agent finish a day of work in minutes. His read, which we think is right: translating exact specifications into code is losing its scarcity value; judgment about which problem to solve is not.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Sep/11/feeling-sad-about-ai/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Security</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Sep/11/datasette-security/">Datasette 1.0a39 and 0.65.4 security releases</a></div>
+        <div class="mention-desc">Datasette shipped two security releases. The feed item carries no detail — if you run a publicly reachable Datasette instance, patch first and read the advisory second.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Sep/11/datasette-security/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Tooling</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Sep/10/trynix/">Any Nix package, live in your browser</a></div>
+        <div class="mention-desc">Not AI news, but genuinely useful: run arbitrary Nix packages in a browser sandbox. Handy for reproducible demos and for trying tooling without polluting a local machine.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Sep/10/trynix/">Simon Willison</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://openai.com/index/cognition-devin-testing-with-astra">Cognition says Devin now tests its own work — verification is the real bottleneck</a></div>
+    <div class="to-watch-why">Buried in OpenAI's customer posts is the more consequential claim: Astra lets Devin test its own changes and demonstrate they work. Self-verification, not code generation, is what actually gates agentic engineering — and an agent grading its own homework is exactly how defect rates rise quietly.</div>
+    <div class="to-watch-watchfor">Watch for: An external benchmark or a customer-published defect-escape rate for agent-authored, agent-tested changes — anything beyond Cognition's and OpenAI's own assurances.</div>
+    <div class="to-watch-sources">Sources: <a href="https://openai.com/index/cognition-devin-testing-with-astra">OpenAI Blog</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Saturday September 12, 2026</div>
+    
+  </div>
+</div>
