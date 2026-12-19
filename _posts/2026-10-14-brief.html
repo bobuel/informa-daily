@@ -1,0 +1,151 @@
+---
+layout: report
+title: "Gemini 4 Argon ships cheap, and Anthropic outgrew Git"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">Gemini 4 Argon ships cheap, and Anthropic outgrew Git</div>
+    <div class="header-date">Wednesday, October 14, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-breaking">Breaking</div>
+      <div class="story-headline"><a href="https://simonwillison.net/2026/Oct/13/llm-gemini/">Gemini 4 Argon is generally available, priced to undercut the frontier for seven weeks</a></div>
+      <div class="story-why">Google made Gemini 4 Argon available via the Gemini API and its $100/month plan. Launch pricing is $2/$10 per million input/output tokens: the same as GPT-6 Sol, half of Claude Opus 5.5, a fifth of Fable 5.1 and GPT-6 Astra. The more useful number is task cost: Artificial Analysis puts its full benchmark run at about $2,407, well below the latest OpenAI, Anthropic and Meta models. Latent Space's read is that independent benchmarks mostly <strong>confirm</strong> Google's claims rather than surprise. The catch: price doubles on December 1, landing at Opus 5.5 levels.</div>
+      <div class="story-forward">→ <strong>If</strong> you route agent workloads by cost, Argon is worth a test now, but budget on the December price, not the launch price. The intro window looks designed to win evals and default-model slots before the increase.</div>
+      <div class="story-sources">Sources: <a href="https://simonwillison.net/2026/Oct/13/llm-gemini/">Simon Willison</a> · <a href="https://www.latent.space/p/ainews-ai-engineer-nyc-gemini-4-argon">Latent Space</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://www.anthropic.com/engineering/redesigning-source-control">Anthropic merges 30,000 changes a day and built its own source control to cope</a></div>
+      <div class="story-why">Anthropic says merged code changes went from about 2,500 a day in May to over 30,000 in September, a 12x jump that Simon Willison plausibly ties to its newest internal models. Git broke under it: a ~100 GB main-branch history and ~25 million CI checkouts a day. A seven-person team built a centralized replacement (Scion, plus a review system called Antique) and migrated in five months. Offline support was skipped because Claude, the heaviest user, is always online.</div>
+      <div class="story-forward">→ <strong>This is the clearest hard number yet</strong> on agentic coding velocity inside a lab. The bottleneck has moved from writing code to infrastructure and review. Expect source control, CI and code review vendors to be the next tooling layer under pressure.</div>
+      <div class="story-sources">Sources: <a href="https://www.anthropic.com/engineering/redesigning-source-control">Anthropic Engineering</a> · <a href="https://simonwillison.net/2026/Oct/13/redesigning-source-control-at-anthropic/">Simon Willison</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://www.theverge.com/news/1010365/shopify-opens-its-catalog-up-to-more-ai-agents">Agentic shopping gets real rails: Shopify opens its catalog, Amex adds an authorization layer</a></div>
+      <div class="story-why">On the same day, Shopify said shoppers can configure their own AI agents to buy on their behalf across its catalog of over a billion listings, and American Express introduced a framework meant to ensure agents only make purchases the user has authorized. One is supply, the other is trust and liability. Together they matter more than either alone.</div>
+      <div class="story-forward">→ <strong>Watch who owns the authorization record.</strong> The next fight is over disputes: when an agent buys the wrong thing, whether the merchant, the card network or the agent provider eats it will decide how fast this scales.</div>
+      <div class="story-sources">Sources: <a href="https://www.theverge.com/news/1010365/shopify-opens-its-catalog-up-to-more-ai-agents">The Verge</a> · <a href="https://techcrunch.com/2026/10/13/amex-introduces-a-framework-to-prevent-ai-agents-from-making-unauthorized-purchases/">TechCrunch</a></div>
+      <div class="story-count">(2 sources)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://gradientflow.com/the-local-ai-question-i-had-backwards/">Local AI is being reframed as a routing decision, not a privacy feature</a></div>
+      <div class="story-why">Liquid AI released LFM2.5-24B-A2B for fast, private on-device agents. Ben Lorica argues the real question is which work should never leave your machine (proprietary code, unpublished plans) when a viable local model exists. Cerebras CEO Andrew Feldman made the same hybrid pitch at Disrupt: assistants running partly local, partly cloud. Liquid's specific claims are not independently checked yet.</div>
+      <div class="story-forward">→ <strong>If</strong> small sparse models keep closing the gap, the design question for agent products becomes a routing policy (local by default for sensitive context, cloud for hard reasoning) rather than a single model choice.</div>
+      <div class="story-sources">Sources: <a href="https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b">Hugging Face / Liquid AI</a> · <a href="https://gradientflow.com/the-local-ai-question-i-had-backwards/">Gradient Flow</a> · <a href="https://techcrunch.com/2026/10/13/cerebras-ceo-says-were-nearing-a-future-where-everyone-has-a-personal-ai-assistant-at-home/">TechCrunch</a></div>
+      <div class="story-count">(3 sources)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Bundling</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/10/13/spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscription/">SpaceXSI bundles X Premium, Grok and Cursor into one subscription</a></div>
+        <div class="mention-desc">One plan, $8 to $200 a month. Putting a coding tool next to a social subscription is a distribution play, not a product insight. Worth noting for where Cursor now sits.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/10/13/spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscription/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Practice</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Oct/13/geoffrey-huntley/">Geoffrey Huntley: enforce agent rules with pre-commit hooks, not AGENTS.md</a></div>
+        <div class="mention-desc">Fail the commit when the diff breaks a convention and inject a corrective prompt. A small, practical pattern that pairs well with the Anthropic velocity story: at that scale, guidance has to be mechanical.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Oct/13/geoffrey-huntley/">Simon Willison</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Robotics</div>
+        <div class="mention-title"><a href="https://www.latent.space/p/dyna">Dyna-2 claims general-purpose physical agents with hour-long autonomy</a></div>
+        <div class="mention-desc">Dyna Robotics' chief scientist on its bet on world action models. Interesting direction; the hour-long autonomy claim is the company's own and needs outside evidence.</div>
+        <div class="mention-sources">Sources: <a href="https://www.latent.space/p/dyna">Latent Space</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Resilience</div>
+        <div class="mention-title"><a href="https://newsletter.pragmaticengineer.com/p/building-resilient-systems">Planning for when your AI vendor goes down</a></div>
+        <div class="mention-desc">Sam Newman's excerpt on disaster recovery for AI-dependent software. Timely given Argon's pricing change: vendor terms are now a risk you plan for, not just a cost.</div>
+        <div class="mention-sources">Sources: <a href="https://newsletter.pragmaticengineer.com/p/building-resilient-systems">Pragmatic Engineer</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://thesequence.substack.com/p/the-sequence-knowledge-issue-949">AI helping build AI: who sets the research agenda?</a></div>
+    <div class="to-watch-why">TheSequence looks inside OpenAI's research automation and argues human scientific judgment still decides what gets pursued; Import AI 476 also takes up creativity and recursive self-improvement. Read alongside Anthropic's 12x merge rate, the automation side is clearly accelerating. Whether oversight keeps pace is the open question, made sharper by last week's OpenAI safety firings.</div>
+    <div class="to-watch-watchfor">Watch for: Watch for: any lab disclosing what share of research decisions, not just code, is now made by models.</div>
+    <div class="to-watch-sources">Sources: <a href="https://thesequence.substack.com/p/the-sequence-knowledge-issue-949">TheSequence</a> · <a href="https://importai.substack.com/p/import-ai-476-creativity-and-rsi">Import AI</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Wednesday October 14, 2026</div>
+    
+  </div>
+</div>
