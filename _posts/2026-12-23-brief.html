@@ -1,0 +1,151 @@
+---
+layout: report
+title: "OpenAI Shows Its Safety Paperwork While Mathematicians Ask for Its Math"
+---
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; }
+    .wrapper { max-width: 640px; margin: 0 auto; background: white; }
+    .header { background: #0f0f0f; color: white; padding: 32px 40px; }
+    .header-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .header-title { font-size: 26px; font-weight: bold; line-height: 1.3; margin-bottom: 8px; color: white; }
+    .header-date { font-size: 13px; color: #666; }
+    .section { padding: 32px 40px 0; background: white; }
+    .section-last { padding-bottom: 32px; }
+    .section-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 24px; }
+    .story { margin-bottom: 32px; }
+    .story:last-child { margin-bottom: 0; }
+    .story-tag { display: inline-block; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 10px; border-radius: 3px; margin-bottom: 10px; }
+    .tag-breaking  { background: #fff0f0; color: #cc2200; }
+    .tag-insight   { background: #f0f4ff; color: #2244cc; }
+    .tag-trend     { background: #f0fff4; color: #1a7a3a; }
+    .tag-research  { background: #fdf0ff; color: #7722cc; }
+    .tag-policy    { background: #fff8e1; color: #a05000; }
+    .story-headline { font-size: 18px; font-weight: bold; margin-bottom: 12px; line-height: 1.4; }
+    .story-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 2px solid #e0e0e0; }
+    .story-why { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 14px; }
+    .story-forward { font-size: 13px; color: #555; line-height: 1.6; background: #fafafa; border-left: 3px solid #ddd; padding: 12px 16px; margin-bottom: 12px; }
+    .story-forward strong { color: #333; }
+    .story-sources { font-size: 12px; color: #888; line-height: 1.4; }
+    .story-sources a { color: #555; text-decoration: none; border-bottom: 1px solid #e8e8e8; }
+    .story-count { font-size: 11px; color: #bbb; margin-top: 4px; }
+    .mention { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
+    .mention:last-child { border-bottom: none; }
+    .mention-bullet { width: 6px; height: 6px; background: #ccc; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .mention-body { flex: 1; }
+    .mention-tag { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+    .mention-title { font-size: 14px; font-weight: bold; margin-bottom: 6px; line-height: 1.4; }
+    .mention-title a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .mention-desc { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 6px; }
+    .mention-sources { font-size: 11px; color: #aaa; }
+    .mention-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .to-watch { padding: 32px 40px; border-top: 1px solid #f0f0f0; background: white; }
+    .to-watch-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8; margin-bottom: 20px; }
+    .to-watch-headline { font-size: 14px; font-weight: bold; margin-bottom: 8px; line-height: 1.4; }
+    .to-watch-headline a { color: #0f0f0f; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
+    .to-watch-why { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+    .to-watch-watchfor { font-size: 13px; color: #333; font-style: italic; margin-bottom: 8px; }
+    .to-watch-sources { font-size: 11px; color: #aaa; }
+    .to-watch-sources a { color: #999; text-decoration: none; border-bottom: 1px solid #eeeeee; }
+    .footer { background: #f5f5f0; padding: 24px 40px; text-align: center; }
+    .footer-main { font-size: 12px; color: #999; margin-bottom: 4px; }
+    .footer-sub { font-size: 11px; color: #bbb; }
+  </style><div class="wrapper">
+  <div class="header">
+    <div class="header-label">Informa — Morning Brief</div>
+    <div class="header-title">OpenAI Shows Its Safety Paperwork While Mathematicians Ask for Its Math</div>
+    <div class="header-date">Wednesday, December 23, 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">AI News</div>
+
+    <div class="story">
+      <div class="story-tag tag-insight">Insight</div>
+      <div class="story-headline"><a href="https://openai.com/index/openai-safety-cases-update">OpenAI now gates every inference research job behind an approved safety case, and publishes a redacted one</a></div>
+      <div class="story-why">This is the most concrete governance disclosure a frontier lab has made this year. Every OpenAI research job that runs inference now needs an approved safety case, enforced automatically by an internal tracking system, and frontier RL runs are reviewed by the board's safety committee before kickoff. The striking detail: after the Navier-Stokes result came from roughly 10,000 collaborating agents, OpenAI paused all agent-fleet research on that model for nearly six weeks (Sept 10 to Oct 20). It also concedes the process slowed research and that some reviews take weeks. Read it alongside Monday's paused-model story: OpenAI is building a public record that it stops things. That record is still self-reported, and the published case is redacted.</div>
+      <div class="story-forward">→ <strong>If</strong> other labs publish comparable cases, safety cases become the de facto disclosure standard that regulators borrow. <strong>If not</strong>, this reads as positioning. The useful test is whether any future case shows a run that was actually stopped by a pre-set trigger.</div>
+      <div class="story-sources">Sources: <a href="https://openai.com/index/openai-safety-cases-update">OpenAI</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize">Mathematicians challenge OpenAI and Anthropic to explain the proofs they keep dropping</a></div>
+      <div class="story-why">OpenAI announced a Birch and Swinnerton-Dyer result via a quiet weekend post; an Anthropic researcher claims Riemann through posts on X. A UIUC professor invited Altman, then anyone at OpenAI, to present the work; Altman declined and no one else has accepted. Many results come with Lean formalizations, so correctness can be checked. The real complaint is that nobody at the labs may be able to explain what the models produced. That is a new problem: verified output without human understanding. Treat the Millennium claims as strong but unexplained until mathematicians digest them.</div>
+      <div class="story-forward">→ <strong>If</strong> neither lab sends someone to present a major result, expect academic bodies to formalize norms for AI-generated proofs, and expect the prestige value of these announcements to fall. A lab that engages first gains real credibility.</div>
+      <div class="story-sources">Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize">The Verge</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-trend">Trend</div>
+      <div class="story-headline"><a href="https://latent.space/p/ainews-openhands-micro1/">micro1 buys OpenHands for over $100M, and the asset is the agent run data</a></div>
+      <div class="story-why">micro1, a training-data vendor to the labs, was already one of OpenHands' biggest customers, using real agent runs to build training environments and evals. It bought the 28-person open-source coding agent company rather than keep licensing. Latent Space's back-of-envelope math is about $4M per engineer. The pattern matters more than the deal: a company's codebase and agent traces now have a resale price, one founder reportedly got $25K for a codebase. Data from real engineering work has become a commodity input to model training.</div>
+      <div class="story-forward">→ <strong>If</strong> this market keeps growing, expect more acquisitions of struggling dev-tool startups for their data, plus contract and IP questions for any company whose code or agent logs pass through a vendor.</div>
+      <div class="story-sources">Sources: <a href="https://latent.space/p/ainews-openhands-micro1/">Latent Space</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+    <div class="story">
+      <div class="story-tag tag-policy">Policy</div>
+      <div class="story-headline"><a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/">Lab restrictions on cryptanalysis reopen an old fight with cryptographers</a></div>
+      <div class="story-why">TechCrunch reports US cryptographers are angry about new limits major labs have placed on helping with cryptanalysis, framing it as a new round of the crypto wars. Which labs and which rules are not clear from what Informa could verify, so hold the details loosely. The direction is clear, though: alongside Anthropic's block on pretraining research help, labs are now fencing off whole technical domains, and the people who work in them are pushing back.</div>
+      <div class="story-forward">→ <strong>If</strong> domain restrictions keep spreading, access to frontier help in sensitive fields becomes a vetted-access question, much like OpenAI's Voyager program. Expect researcher-exemption programs to follow.</div>
+      <div class="story-sources">Sources: <a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/">TechCrunch</a></div>
+      <div class="story-count">(1 source)</div>
+    </div>
+  </div>
+
+  <div class="section section-last">
+    <div class="section-label">Noteworthy Mentions</div>
+
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Enterprise</div>
+        <div class="mention-title"><a href="https://openai.com/index/chatgpt-financial-services-updates">ChatGPT for Financial Services moves to GPT-6.3 Astra with screeners and LSEG data</a></div>
+        <div class="mention-desc">OpenAI adds company screeners, LSEG consensus estimates and Grata private-company data, naming Evercore, Millennium and Cantor as users. A vertical push into data partnerships; performance claims rest on an internal eval.</div>
+        <div class="mention-sources">Sources: <a href="https://openai.com/index/chatgpt-financial-services-updates">OpenAI</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Policy</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">Indian nonprofit asks regulator to block Meta's Muse on WhatsApp unless rivals get access</a></div>
+        <div class="mention-desc">A complaint, not a ruling. Worth noting because WhatsApp's biggest market is India, and assistant distribution through messaging is becoming an antitrust question.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Coding Agents</div>
+        <div class="mention-title"><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">Cognition puts Devin on iPhone and iPad</a></div>
+        <div class="mention-desc">Delegate, review and merge from a phone. Incremental, but it confirms the workflow shift: coding agents are supervised asynchronously, not driven line by line.</div>
+        <div class="mention-sources">Sources: <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch</a></div>
+      </div>
+    </div>
+    <div class="mention">
+      <div class="mention-bullet"></div>
+      <div class="mention-body">
+        <div class="mention-tag">Security</div>
+        <div class="mention-title"><a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/">Claude Opus 5.6 caught a code-execution bug in a Datasette plugin</a></div>
+        <div class="mention-desc">Simon Willison says the model flagged that a malicious filename could trigger code execution while he was integrating the plugin. One anecdote, but a useful early read on Opus 5.6 as a code reviewer.</div>
+        <div class="mention-sources">Sources: <a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/">Simon Willison</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="to-watch">
+    <div class="to-watch-label">To Watch</div>
+    <div class="to-watch-headline"><a href="https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/">Whether Anthropic's research restrictions survive the Claude 5.6 system card scrutiny</a></div>
+    <div class="to-watch-why">Claude 5.6 is now widely available (Simon's LLM plugin shipped support yesterday), and detailed system card reviews are landing. The capability story was settled Monday; the open question is whether developer backlash (#DeClaude) forces Anthropic to narrow its block on pretraining research help before the next Opus.</div>
+    <div class="to-watch-watchfor">Watch for: any Anthropic clarification, exemption program, or scope change to the research restrictions; and whether OpenAI or Google adopt similar limits.</div>
+    <div class="to-watch-sources">Sources: <a href="https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/">Zvi Mowshowitz</a> · <a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">Simon Willison</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-main">Stay informed with Informa</div>
+    <div class="footer-sub">Informa Intelligence Digest · Wednesday December 23, 2026</div>
+    
+  </div>
+</div>
